@@ -1,0 +1,20 @@
+{
+  "capture": "vfd python-obd capture",
+  "timestamp": "2026-12-05T17:40:12",
+  "protocol": "ISO 15765-4 (CAN 11/500)",
+  "vin": null,
+  "mil": true,
+  "dtcs": [["P0171", "System Too Lean (Bank 1)"], ["P0174", "System Too Lean (Bank 2)"]],
+  "pending": [["P0300", "Random/Multiple Cylinder Misfire Detected"]],
+  "freeze_frame": {
+    "DTC": ["P0171", "System Too Lean (Bank 1)"],
+    "RPM": "742.0 revolutions_per_minute",
+    "COOLANT_TEMP": "88 degree_Celsius",
+    "ENGINE_LOAD": "21.6 percent",
+    "SHORT_FUEL_TRIM_1": "6.3 percent",
+    "LONG_FUEL_TRIM_1": "24.2 percent",
+    "SHORT_FUEL_TRIM_2": "5.5 percent",
+    "LONG_FUEL_TRIM_2": "22.7 percent",
+    "SPEED": "0 kph"
+  }
+}

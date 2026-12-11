@@ -1,0 +1,36 @@
+[project]
+name = "vehicle-fault-diagnosis"
+version = "0.1.0"
+description = "Reasoning layer for vehicle diagnostics: rank causes from scan data, pick the cheapest discriminating test, re-rank, confirm the fix."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+# The skill's scripts are stdlib-only on purpose, so they run with a bare
+# `python3` inside Claude Desktop / Claude Code without installing anything.
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "vfd-obd-mcp"]
+
+[tool.uv.workspace]
+members = ["mcp-server"]
+
+[tool.uv.sources]
+vfd-obd-mcp = { workspace = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "mcp-server/tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["vfd_mcp"]
+
+[tool.ruff.format]
+exclude = ["*.md"]

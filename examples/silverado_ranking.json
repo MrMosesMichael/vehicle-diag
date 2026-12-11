@@ -1,0 +1,71 @@
+[
+  {
+    "cause": "Low-pressure fuel supply restriction or air intrusion (filter/water separator, pre-filter screen, supply lines)",
+    "likelihood": "medium",
+    "cost": "$",
+    "difficulty": "easy",
+    "evidence_for": [
+      {
+        "text": "P0087 Fuel Rail Pressure Too Low is current",
+        "class": "measured",
+        "source": "scan 1"
+      },
+      {
+        "text": "Supply path runs in-tank pre-filter -> filter/heater/water separator with hand primer -> engine-driven supply + HP pump",
+        "class": "documented",
+        "source": "Manual: ... Component Tests and General Diagnostics > Fuel System Diagnosis"
+      },
+      {
+        "text": "TSB 08-06-04-029C covers LBZ P0087 / lack of power / runs rough / no start and directs diagnosis of fuel system components",
+        "class": "documented",
+        "source": "TSB 08-06-04-029C (Jul 20, 2009), manual: Powertrain Management > ... > Fuel System - MIL ON/DTC P0087/No Power/Runs Rough > Overview"
+      }
+    ],
+    "evidence_against": []
+  },
+  {
+    "cause": "FRP sensor or its 5 V reference / signal / low-reference circuit",
+    "likelihood": "medium",
+    "cost": "$$",
+    "difficulty": "moderate",
+    "evidence_for": [
+      {
+        "text": "P0191 (FRP sensor performance) in history",
+        "class": "measured",
+        "source": "scan 1"
+      },
+      {
+        "text": "FRP sensor is 3-wire on a 5 V reference; ECM 5 V references are bussed in 3 groups internally",
+        "class": "documented",
+        "source": "Manual: A L L DTC > P0087 and P0652 charts"
+      }
+    ],
+    "evidence_against": [
+      {
+        "text": "No 5 V reference codes (P0652/P0653) stored",
+        "class": "measured",
+        "source": "scan 1"
+      }
+    ]
+  },
+  {
+    "cause": "High-pressure side (pump, rail pressure control, leakage)",
+    "likelihood": "low",
+    "cost": "$$$$",
+    "difficulty": "shop",
+    "evidence_for": [
+      {
+        "text": "Chart system description: the high-pressure pump feeds the rails and FRP measures that side",
+        "class": "documented",
+        "source": "Manual: A L L DTC > P0087"
+      }
+    ],
+    "evidence_against": [
+      {
+        "text": "TSB 08-06-04-029C warns against installing another injection pump if one was already replaced for these symptoms (pump replacement is not the default answer)",
+        "class": "documented",
+        "source": "TSB 08-06-04-029C"
+      }
+    ]
+  }
+]

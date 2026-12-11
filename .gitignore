@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+# Local, copyrighted service manuals and personal case files never go in the repo
+manuals.json
+cases/
+.cache/
+
+# Local hand-off notes (mention personal vehicle cases)
+HANDOFF.md

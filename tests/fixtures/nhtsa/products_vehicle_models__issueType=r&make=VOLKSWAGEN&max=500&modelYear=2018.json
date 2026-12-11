@@ -1,0 +1,116 @@
+{
+ "url": "https://api.nhtsa.gov/products/vehicle/models?modelYear=2018&make=VOLKSWAGEN&issueType=r&max=500",
+ "fetched_at": 1796930385,
+ "status": 200,
+ "data": {
+  "count": 21,
+  "message": "Results returned successfully",
+  "results": [
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "ALLTRACK"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "BEETLE"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "BEETLE"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "E-GOLF"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "GOLF"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "GOLF GTI"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "GOLF R"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "GOLF SPORTWAGEN"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "JETTA"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "JETTA GLI"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "PASSAT"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN LTD"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN LTD"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "GTI"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN LIMITED"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "TIGUAN"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "ATLAS"
+   },
+   {
+    "modelYear": "2018",
+    "make": "VOLKSWAGEN",
+    "model": "ATLAS"
+   }
+  ]
+ }
+}

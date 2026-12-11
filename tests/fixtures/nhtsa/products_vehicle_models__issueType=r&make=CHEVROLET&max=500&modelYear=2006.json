@@ -1,0 +1,241 @@
+{
+ "url": "https://api.nhtsa.gov/products/vehicle/models?modelYear=2006&make=CHEVROLET&issueType=r&max=500",
+ "fetched_at": 1796930381,
+ "status": 200,
+ "data": {
+  "count": 46,
+  "message": "Results returned successfully",
+  "results": [
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COBALT"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COLORADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "SILVERADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "IMPALA"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COLORADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "MALIBU"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "MALIBU"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "SILVERADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "IMPALA"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "MONTE CARLO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COBALT"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COBALT"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "MONTE CARLO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "COLORADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "SILVERADO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "AVALANCHE"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "AVEO"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "EQUINOX"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "SUBURBAN"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "TAHOE"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "TRAILBLAZER"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "EXPRESS 3500 15 PASSENGER"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "MALIBU MAXX"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "UPLANDER"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "CORVETTE"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "CORVETTE Z06"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "SSR"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "HHR"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "EXPRESS"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "TRAILBLAZER EXT"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "W4500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "W3500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "EXPRESS 2500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "OPTRA"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "C4500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "C5500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "KODIAK"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "T-SERIES"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "DENALI"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "C8500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "C7500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "C6500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "BLAZER"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "G1500"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "S10"
+   },
+   {
+    "modelYear": "2006",
+    "make": "CHEVROLET",
+    "model": "G VAN BUS"
+   }
+  ]
+ }
+}

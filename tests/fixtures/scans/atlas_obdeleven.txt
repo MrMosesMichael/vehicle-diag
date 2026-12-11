@@ -1,0 +1,23 @@
+OBDeleven full scan
+Car: Volkswagen Atlas 2018 2.0 TSI
+VIN: 1V2XX2CA0JC000001
+Mileage: 96540 km
+Date: 2026-12-03 08:14
+
+01 Engine
+P0562 00 - System voltage - Too low
+Status: Intermittent, Confirmed
+Freeze frame:
+Mileage: 96512 km
+Date: 2026-12-01 07:02:11
+Voltage terminal 30: 10.8 V
+
+03 Brakes 1
+U3003 16 - Supply voltage - Below threshold
+Status: Intermittent, Confirmed
+
+08 Air Conditioning
+No faults
+
+5F Information Electronics
+No response

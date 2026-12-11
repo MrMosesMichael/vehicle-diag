@@ -1,0 +1,51 @@
+Car Scanner ELM OBD2
+Version: 2.2.61/2.2.61/iOS
+DTC report
+Connection profile: Chevrolet OBD-II / EOBD Diesel + CAN 11 bit (2004 - present)Date: 12/10/2026 11:39:11 AM
+VIN: 1GCHK23D36F******
+============================
+OBD-IIOBD-II
+DTCs: 4
+----------------------------
+U0106 [0xC106]
+Data bus, glow plug control module - no communication
+Status: Confirmed
+----------------------------
+P2563 [0x2563]
+Turbocharger (TC) boost control position sensor - range/performance problem
+Status: Confirmed
+----------------------------
+P003A [0x003A]
+Turbocharger (TC)/supercharger (SC) boost pressure control A - learning limit exceeded
+Status: Confirmed
+----------------------------
+P0522 [0x0522]
+Engine oil pressure sensor/switch - low voltage
+General Electrical Failures: short to ground [0x02]
+Status: GM failure record
+============================
+Engine control unitEngine control unit
+DTCs: 4
+----------------------------
+P003A [0x003A]
+Turbocharger (TC)/supercharger (SC) boost pressure control A - learning limit exceeded
+General Electrical Failures: short to battery [0x01]
+Status: GM failure record
+----------------------------
+P2563 [0x2563]
+Turbocharger (TC) boost control position sensor - range/performance problem
+General Electrical Failures: short to battery [0x01]
+Status: GM failure record
+----------------------------
+U0106 [0xC106]
+Data bus, glow plug control module - no communication
+General Electrical Failures: open circuit [0x04]
+Status: GM failure record
+----------------------------
+P0522 [0x0522]
+Engine oil pressure sensor/switch - low voltage
+General Electrical Failures: short to ground [0x02]
+Status: GM failure record
+============================
+Transmission control unit #2
+No DTC found.

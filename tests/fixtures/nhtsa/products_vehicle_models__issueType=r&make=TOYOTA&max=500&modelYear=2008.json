@@ -1,0 +1,151 @@
+{
+ "url": "https://api.nhtsa.gov/products/vehicle/models?modelYear=2008&make=TOYOTA&issueType=r&max=500",
+ "fetched_at": 1796930386,
+ "status": 200,
+ "data": {
+  "count": 28,
+  "message": "Results returned successfully",
+  "results": [
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TACOMA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TUNDRA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "MATRIX"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TACOMA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TACOMA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TUNDRA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "TUNDRA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "MATRIX"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SCION XB"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "4RUNNER"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "AVALON"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "CAMRY"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "CAMRY HYBRID"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "COROLLA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "FJ CRUISER"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "PRIUS"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "RAV4"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SIENNA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "YARIS"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SCION TC"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SCION XD"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "YARIS LIFTBACK"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SEQUOIA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "LANDCRUISER"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "HIGHLANDER HYBRID"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "HIGHLANDER"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SOLARA"
+   },
+   {
+    "modelYear": "2008",
+    "make": "TOYOTA",
+    "model": "SOLARA"
+   }
+  ]
+ }
+}

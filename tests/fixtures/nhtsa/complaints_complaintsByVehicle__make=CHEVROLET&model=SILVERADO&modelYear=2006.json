@@ -1,0 +1,2927 @@
+{
+ "url": "https://api.nhtsa.gov/complaints/complaintsByVehicle?make=CHEVROLET&model=SILVERADO&modelYear=2006",
+ "fetched_at": 1796930384,
+ "status": 200,
+ "data": {
+  "count": 130,
+  "message": "Results returned successfully",
+  "results": [
+   {
+    "odiNumber": 11770161,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/01/2026",
+    "dateComplaintFiled": "10/09/2026",
+    "vin": "1GCHK24D26E",
+    "components": "AIR BAGS",
+    "summary": "The contact owns a 2006 Chevrolet Silverado 2500. The contact stated that the front impact sensor failed and the air bag warning light was illuminated. The manufacturer was notified of the failure and was unable to provide a replacement part because the part was no longer manufactured. The manufacturer was notified of the failure. The dealer confirmed the failure. The failure mileage was 101,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11675925,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 1,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/22/2025",
+    "dateComplaintFiled": "07/24/2025",
+    "vin": "1GBJC34D16E",
+    "components": "WHEELS",
+    "summary": "The contact owns a 2006 Chevrolet Silverado 3500. The contact stated that while driving at a low rate of speed, the contact heard an abnormal, thud-like noise emitted from the vehicle. The contact pulled into an independent tire shop and inspected the tires. The contact found no defect with the tires and chose to proceed with driving the vehicle. While driving at approximately 40 mph, the front passenger-side tire detached from the vehicle without warning. Due to the failure, the vehicle crashed into a ditch. The air bags did not deploy. A police report was not filed. The vehicle was towed to an independent mechanic, and the contact sought medical attention for pain in her back. The contact was diagnosed with a sprain to the right side of her neck and right side of her back. The vehicle was then towed to a different independent mechanic, where they determined that the wheel assembly hub had detached from the vehicle. Upon investigation, the contact discovered NHTSA Campaign Number: 07E106000(Wheels) and linked the failure to the recall. The manufacturer was informed about the failure. The vehicle was not repaired but remained in the possession of the independent mechanic. The failure mileage was unknown.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11565150,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/12/2024",
+    "dateComplaintFiled": "01/12/2024",
+    "vin": "1GCEK14V26E",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "A LITTLE WHILD AFTER TURNING THE TRUCK OFF I NOTICED SMOKE COMING FROM INSIDE THE TRUCK. AFTER PUTTING OUT THE FIRE, I INSPECTED THE WIRES TO FIND THAT THE BLOWER MOTOR HAD SHORTED OUT AND CAUGHT FIRE. I HAVE HAD A SIMILIAR ISSUE WITH MY 2003 AS WELL BUT WAS ABLE TO CATCH THE ISSUE BEFORE ANY FIRE BROKE OUT. THERE NEEDS TO BE A RECALL ON THIS PART. THANKFULLY NOONE WAS HURT BUT THIS IS A DEFINITE SAFETY ISSUE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11399892,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/07/2017",
+    "dateComplaintFiled": "03/09/2021",
+    "vin": "1GCEK14V66E",
+    "components": "POWER TRAIN,UNKNOWN OR OTHER,ENGINE",
+    "summary": "EXHAUST MANIFOLD BOLTS BROKE OFF AND IS NOW LEAKING EXHAUST FUMES IN SIDE THE TRUCK ALSO EMISSIONS IS EFFECTED FOR OSHA OR EMISSION TEST THIS IS A PROBLEM OF SAFETY I HAVE SEEN ALOT OF PEOPLE WITH SAME PROBLEM AND YET NO RECALL ,IT IS A PROBLEM IN ALL PHASES OF OPERATION OF THE  TRUCK ONLY HAS 49,000 MILES  DON'T HAVE A PHOTO BUT SURELY YOU ARE REALLY FAMILIAR WITH THIS PROBLEM USUALLY ITS THE FRONT AND REAR BOLTS CAUSE IS INFERIOR MATERIALS AND WORKMANSHIP ALSO CAN CAUSE CATALYTIC CONVERTER FAILURE THE COST OF THIS REPAIR SHOULD BE ON GM AS IT CAN RUN 1000S TO FIX",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11349819,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/24/2020",
+    "dateComplaintFiled": "08/17/2020",
+    "vin": "",
+    "components": "TIRES",
+    "summary": "DURING A TRIP WITH 6 MONTH OLD TIRES, TWO OUT OF 6 TIRES FAILED. ONE WAS A DEEMED A ROAD HAZARD BY THE MANUFACTURER.  GIVEN THESE TIRES WERE PURCHASED AND INSTALLED ON A TOW VEHICLE WITH RATINGS FOR THE VEHICLE AND FAILED ON A 75 DEGREE DAY WITH A LIGHT MIST. I WOULD SUSPECT THAT THE TIRES ARE NOT CAPABLE OF MEETING THE RATED SPECS. THE TIRES WERE PURCHASED JANUARY FROM TREADWRIGHT CORP.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Equipment",
+      "productYear": "9999",
+      "productMake": "UNKNOWN",
+      "productModel": "UNKNOWN",
+      "manufacturer": "UNKNOWN MANUFACTURER"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11283087,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/28/2016",
+    "dateComplaintFiled": "12/01/2019",
+    "vin": "1GCEK19V86Z",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE PEDAL GOES TO FLOOR WITHOUT WARNING AT LOW SPEED.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11222027,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/23/2019",
+    "dateComplaintFiled": "06/24/2019",
+    "vin": "2GCEK13T961",
+    "components": "AIR BAGS",
+    "summary": "TAKATA RECALL. THE SERVICE AIRBAG SOON LIGHT IS ON.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11191625,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 1,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/10/2019",
+    "dateComplaintFiled": "03/26/2019",
+    "vin": "2GCEC19N561",
+    "components": "AIR BAGS",
+    "summary": "DID NOT INFLATE DESPITE 3 GOOD \"SWATS\" TO THE NOSE OF THE VEHICLE. VEHICLE RUNNING GOING THRU CORNERS AT APPROXIMATELY 35 MPH",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11171044,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/20/2019",
+    "dateComplaintFiled": "01/20/2019",
+    "vin": "1GCEK19V06Z",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "THE HEATING BLOWER STOPPED WORKING FOR ABOUT 10 MIN LAST WEEK AND TODAY DIDN'T WORK AT ALL UNTIL I WIGGLED HARNESS. CAN'T KEEP IT GOING. KEEPS STOPPING UNTIL I WIGGLE WIRES AND THEN I ONLY GET A COUPLE MIN IF THAT.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11097975,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 1,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/11/2018",
+    "dateComplaintFiled": "05/25/2018",
+    "vin": "2GCEK13T861",
+    "components": "AIR BAGS",
+    "summary": "TL* THE CONTACT OWNED A 2006 CHEVROLET SILVERADO 1500. WHILE DRIVING AT AN UNKNOWN SPEED, THE CONTACT SWERVED TO AVOID HITTING A DEER. THE CONTACT LOST CONTROL OF THE VEHICLE AND IT FLIPPED OVER AND LANDED ON ITS SIDE IN A DITCH. THE AIR BAGS FAILED TO DEPLOY. AS A RESULT, THE CONTACT SUSTAINED A BROKEN NECK, HEAD TRAUMA, AND BACK AND NECK BRUISES THAT REQUIRED MEDICAL ATTENTION. A POLICE REPORT WAS FILED. THE VEHICLE WAS TOWED TO A TOW LOT AND DEEMED A TOTAL LOSS. THE DEALER AND MANUFACTURER WERE NOT MADE AWARE OF THE FAILURE. THE FAILURE MILEAGE WAS UNKNOWN.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11075302,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/27/2018",
+    "dateComplaintFiled": "02/27/2018",
+    "vin": "1GCEC19V46Z",
+    "components": "AIR BAGS",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT THE AIR BAG WARNING INDICATOR FLASHED. THE CONTACT STATED THAT THE FAILURE OCCURRED FOR APPROXIMATELY ONE YEAR. THE VEHICLE WAS TAKEN TO THE DEALER (PARADISE CHEVROLET/CADILLAC IN TEMECULA, CALIFORNIA. THE MANUFACTURER WAS NOTIFIED OF THE FAILURE. THE VEHICLE WAS NOT REPAIRED. THE APPROXIMATE FAILURE MILEAGE WAS 289,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11019885,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/23/2017",
+    "dateComplaintFiled": "08/26/2017",
+    "vin": "1GCHK23D76F",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "APPEARS GM'S FAULTY BLOWER MOTOR RESISTOR HAS CLAIMED MY 2ND TRUCK. FIRE STARTED WHILE PARKED IN PARKING LOT. FIRE OCCURS ON PASSENGER SIDE AROUND GLOVE BOX AND GROWS. THIS TRUCK GAVE NO INDICATION OF \"MELTING WIRES\" THERE WAS NO SMELL OR SMOKE WHEN PARKED.  THIS PART OF A SPECIAL COVERAGE #10240",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 11006256,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/15/2012",
+    "dateComplaintFiled": "07/18/2017",
+    "vin": "2GCEK13T461",
+    "components": "SERVICE BRAKES",
+    "summary": "SEVERELY RUSTED BRAKE LINES",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10990557,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/15/2017",
+    "dateComplaintFiled": "05/19/2017",
+    "vin": "2GCEK19N261",
+    "components": "SERVICE BRAKES",
+    "summary": "MOVING BOAT IN MY YARD WHEN BRAKE PEDAL WENT TO THE FLOOR, USED EMERGENCY BRAKE TO STOP. BRAKE LINE TO LEFT FRONT WAS COMPLETELY SPLIT OPEN . LINE IS SEVERELY RUSTED IN SPOTS.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10947931,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/17/2017",
+    "dateComplaintFiled": "01/27/2017",
+    "vin": "3GCEC14XX6G",
+    "components": "SERVICE BRAKES",
+    "summary": "LOSS OF BREAKS,RUSTED OUT BREAKLINES.PEDAL WENT TO THE FLOOR,NO BREAKS AT ALL! (SOMEONES GOING TO DIE)",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10910055,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/23/2016",
+    "dateComplaintFiled": "09/27/2016",
+    "vin": "1GCEK19B56Z",
+    "components": "ENGINE",
+    "summary": "MY VEHICLE IS BURNING MORE OIL THAN NORMAL. I PURCHASED THE PICKUP ON AUG 10, 2016 AND THE DAY PRIOR THE DEALERSHIP HAD JUST DONE A FRESH OIL CHANGE. I DOUBLE CHECKED THE NEW OIL BEFORE DRIVING FROM THE LOT AND SEEN THE OIL WAS NEW AND FRESH. A MONTH AND A HALF LATER MY HUSBAND IS DRIVING HOME FROM CAPE MAY NEW JERSEY WHICH IS A 6 HOUR DRIVE AND JUST AFTER FILLING UP HIS GAS TANK AND DRIVING HOME...THE VEHICLE STARTS SMOKING PROFUSELY. HE HAD TO ADD 5 QUARTS OF OIL TO THE VEHICLE BECAUSE IT LOOKED AS THOUGH THE OIL WAS COMPLETELY DRAINED FROM THE ENGINE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10895997,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/14/2016",
+    "dateComplaintFiled": "08/15/2016",
+    "vin": "1GCJK33D66F",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 3500. WHILE DRIVING 40 MPH, THE BRAKE PEDAL WAS DEPRESSED, BUT THE VEHICLE DID NOT STOP. THE VEHICLE WAS NOT DIAGNOSED NOR REPAIRED. THE CONTACT STATED THAT THE STEEL BRAKE LINE HAD RUSTED. THE MANUFACTURER WAS NOT NOTIFIED OF THE FAILURE. THE FAILURE MILEAGE WAS 109,110.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10865371,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/14/2016",
+    "dateComplaintFiled": "05/17/2016",
+    "vin": "1GCEK19B86Z",
+    "components": "SERVICE BRAKES",
+    "summary": "PARKED VEHICLE IN DRIVEWAY, MOVED IT ABOUT THREE FEET AND BRAKED. THE PEDAL WENT TO THE FLOOR. LOOKED UNDER THE TRUCK AND FOUND A LARGE PUDDLE OF BRAKE FLUID COMING FROM A RUSTED THROUGH BRAKE LINE. UPON FURTHER INSPECTION THE OTHERS WERE IN THE SAME STATE. LUCKY THIS DIDN'T HAPPEN WITH FAMILY ONBOARD WHILE DRIVING ON A ROADWAY, COULD HAVE RESULTED IN A TERRIBLE ACCIDENT.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10851528,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/24/2016",
+    "dateComplaintFiled": "03/25/2016",
+    "vin": "2GCEK13T361",
+    "components": "SERVICE BRAKES",
+    "summary": "REAR BRAKE LINE RUSTED COMPLETELY THROUGH DURING NORMAL DRIVING OPERATION WHICH RESULTED IN A BRAKE FLUID SPILL AND REDUCED BRAKING CAPACITY OF THE VEHICLE.  VEHICLE WAS ON A CITY STREET TURNING ONTO A HIGHWAY WHEN THE INCIDENT HAPPENED.  FURTHER INSPECTION FOUND THAT ALL BRAKE LINES ON THE VEHICLE HAD EXTENSIVE CORROSION AND HAD TO BE REPLACED.  VEHICLE HAD 120,000 MILES ON IT WITH NO ACCIDENT HISTORY.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10821109,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/16/2016",
+    "dateComplaintFiled": "01/19/2016",
+    "vin": "1GCEK19Z96Z",
+    "components": "VEHICLE SPEED CONTROL,WHEELS,SERVICE BRAKES",
+    "summary": "AS I COME TO A STOP, THE BRAKE PEDAL PULSATES FROM ABS ACTIVATION INCREASING BRAKING TIME AND DISTANCE. THE GROUND IS DRY WHILE THIS HAPPENS. AFTER A WHILE THE AND LIGHT COMES ON. WAS TOLD BY A DEALER MECHANIC IT WAS A BAD ABS SENSOR AND TO REPLACE HUB. I DID AND NOW, TWO YEARS LATER, IT IS HAPPENING AGAIN. NOW I'M BEING TOLD IT IS A PROBLEM WITH ELEMENTS IN MY AREA, BEING IN A SNOWBELT STATE, GETTING INTO WHEEL SPEED SENSOR AND BLOCKING SIGNAL. SAME EXACT SYMPTOMS AS LAST TIME, DIFFERENT DIAGNOSIS. NEITHER TIME DID THEY PLUG INTO MY TRUCK FOR CODES. BOTH TIMES, I HAVE TO OPEN MY WALLET FOR FAULTY PRODUCTS.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10808754,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/05/2015",
+    "dateComplaintFiled": "12/07/2015",
+    "vin": "1GCHK29D56E",
+    "components": "POWER TRAIN,AIR BAGS",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 2500. WHILE THE TODDLER WAS PLACED IN THE DRIVER SEAT OF THE VEHICLE, SHE TURNED THE KEY TO THE ACCESSORY POSITION. THE VEHICLE ROLLED DOWN THE HILL AND CRASHED INTO A TREE. THE AIR BAGS DID NOT DEPLOY. THE TODDLER DID NOT SUSTAIN ANY INJURIES. A POLICE REPORT WAS NOT FILED. THE VEHICLE WAS NOT TAKEN TO A DEALER OR DIAGNOSED. THE MANUFACTURER WAS NOT MADE AWARE OF THE FAILURE. THE FAILURE MILEAGE WAS APPROXIMATELY 215,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10788039,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/01/2015",
+    "dateComplaintFiled": "11/03/2015",
+    "vin": "2GCEK13Z161",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE LINE RUPTURE DO TO RUSTED LINES, SPEED 45 MPH NO BRAKES AT ALL AND USED EMERGENCY BRAKE TO FINALLY STOP ON SHOULDER OF ROAD.. BRAKE FLUID UNDER DRIVES SIDE DOOR NEAR THE FRAME.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10775433,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/12/2014",
+    "dateComplaintFiled": "09/23/2015",
+    "vin": "",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. WHILE DRIVING APPROXIMATELY 35 MPH, THE BRAKE PEDAL WAS DEPRESSED, BUT THE VEHICLE HESITATED TO STOP. THE VEHICLE WAS TOWED TO AN INDEPENDENT MECHANIC FOR DIAGNOSTIC TESTING. THE MECHANIC REPLACED THE BRAKE SYSTEM BUT THE FAILURE RECURRED. THE VIN WAS UNAVAILABLE. THE MANUFACTURER WAS NOT NOTIFIED OF THE FAILURE. THE APPROXIMATE FAILURE MILEAGE WAS 110,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10750247,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/19/2015",
+    "dateComplaintFiled": "08/21/2015",
+    "vin": "2GCEK13T561",
+    "components": "SERVICE BRAKES",
+    "summary": "LEAVING MY DRIVE WAY MY BRAKE PEDDLE WENT ALL THE WAY TO THE FLOOR. I HAD TO USE EMERGENCY BRAKE TO STOP TRUCK. AFTER CHECKING FOR PROBLEM I FOUND THAT THE METAL BRAKE LINE FROM THE MASTER CYLINDER TO THE BRAKES HAD RUSTED THROUGH IN THE ENGINE AREA AND BRAKE FLUID WAS BEING SPRAYED ON THE MANIFOLD. (IF ENGINE WAS HOTTER THEIR COULD HAVE BEEN A FIRE.) TRUCK IS SITTING IN MY DRIVEWAY STILL NOT FIXED.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10746459,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/27/2015",
+    "dateComplaintFiled": "08/05/2015",
+    "vin": "",
+    "components": "STRUCTURE",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO. THE CONTACT STATED THAT THE FRAME UNDERNEATH THE VEHICLE WAS RUSTED. THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC, WHO DIAGNOSED THAT THE MANUFACTURER USED AN INFERIOR STEEL MATERIAL TO MAKE THE VEHICLE. THE CONTACT STATED THAT THE MANUFACTURER ACKNOWLEDGED THAT AN INFERIOR MATERIAL WAS USED, BUT DID NOT OFFER ANY HELP. THE FAILURE MILEAGE WAS 150,000. THE VIN WAS UNAVAILABLE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10731763,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/22/2015",
+    "dateComplaintFiled": "07/02/2015",
+    "vin": "1GCEC14X56Z",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING AT APPROXIMATELY 55 MPH, THE BRAKE PEDAL WAS DEPRESSED AND THERE WAS AN INCREASED IN STOPPING DISTANCE. THE CONTACT DISCOVERED THAT THE BRAKE LINES RUSTED AND CORRODED CAUSING THE BRAKE FLUID TO LEAK FROM THE VEHICLE. THE VEHICLE WAS TAKEN TO THE DEALER WHO DIAGNOSED THAT THE BRAKE LINES NEEDED TO BE REPLACED. THE VEHICLE WAS NOT REPAIRED. THE MANUFACTURER WAS NOTIFIED OF THE FAILURE. THE FAILURE MILEAGE WAS 26,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10726920,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/12/2014",
+    "dateComplaintFiled": "06/23/2015",
+    "vin": "3GCEK14V26G",
+    "components": "SERVICE BRAKES",
+    "summary": "THIS IS THE 2ND TIME THAT A BRAKE LINE BLEW OUT ON THIS TRUCK. NO WARNING THAT ANYTHING WAS WRONG. APPLIED BRAKES COMING TO A STOP SIGN AND BRAKE PEDAL WENT TO THE FLOOR. NO PEDAL RESPONSE. THIS TRUCK IS KEPT CLEAN AND MILEAGE IS UNDER 34000. PLEASE LOOK INTO THIS.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10722584,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/30/2015",
+    "dateComplaintFiled": "06/01/2015",
+    "vin": "2GCEC13VX61",
+    "components": "SERVICE BRAKES",
+    "summary": "I PRESSED THE BRAKE PEDAL AND IT WENT TO THE FLOOR AS THE STEEL LINE LEADING TOWARD THE REAR AXLE BURST, THE FAILURE OCCURRED NEAR THE LEFT REAR WHEEL WELL IN THE LINE FOLLOWING THE TOP OF THE LEFT FRAME RAIL TOWARD THE REAR AXLE. LUCKILY THE VEHICLE WAS STATIONARY WHEN IT HAPPENED, SO NO PERSONAL INJURY OCCURRED.THE BRAKE LINES HAVE BEEN INSPECTED AND PASSED ANNUALLY, WITH THE LAST INSPECTION TAKING PLACE EIGHT MONTHS AGO IN SEPTEMBER 2014.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10715081,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/06/2015",
+    "dateComplaintFiled": "05/07/2015",
+    "vin": "2GCEK13Z761",
+    "components": "SERVICE BRAKES",
+    "summary": "DRIVING DOWN MY STREET TO GO TO STORE WENT TO STOP AT END OF STREET TO TURN LEFT THE BRAKE PEDAL WENT TO THE FLOOR AND I ALMOST RUN INTO A CAR IN FRONT OF ME. I THEN BACK UP AND BUT IT IN FRONT OF HOUSE. IF I WOULD HAVE BEEN ON A MAIN ROAD AND HAD TO STOP I WOULD HAVE BEEN IN AN ACCIDENT . THE ABS  DIDN'T WORK AT ALL IF THIS IS WHAT IT IS SUPPOSE TO DO, THERE WAS NO STOPPING OF THIS TRUCK.  THIS WAS THE REAR BRAKE LINE UP BY THE FRAME OF THE TRUCK WITH CONNECTOR.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10712273,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/22/2015",
+    "dateComplaintFiled": "04/22/2015",
+    "vin": "1GCHK29U86E",
+    "components": "SERVICE BRAKES",
+    "summary": "I WAS POSITIONING MY CHEVY SILVERADO 2500 YEAR 2006 TO HOOK UP MY TRAVEL TRAILER RV. AS I WAS BACKING UP TO LINE UP THE HITCH TO THE RV BALL THE BRAKE PEDAL WENT TO THE FLOOR AND I LOST ALL BRAKING. I HAD TO PUT THE GEAR SHIFT IN PARK TO STOP THE SLIGHT ROLL. I LOOKED UNDER THE TRUCK AND THERE WAS BRAKE FLUID ALL OVER MY DRIVEWAY WHERE IT HAD COME OUT OF A CORRODED BRAKE LINE UNDER THE DRIVERS SEAT. THIS TRUCK ONLY HAS 97,797 MILE ON IT.  I AM VERY FORTUNATE THAT THE CORRODED BRAKE LINE FAILED BEFORE I WAS ABLE TO HOOK UP THE RV AND START DRIVING, I COULD HAVE HAD A SERIOUS ACCIDENT THAT MIGHT HAVE KILLED SOMEONE.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10695033,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/16/2015",
+    "dateComplaintFiled": "03/18/2015",
+    "vin": "2GCEK13T661",
+    "components": "STRUCTURE,TIRES",
+    "summary": "THE SPARE TIRE STRUCTURE DISINTEGRATED DUE TO RUST. THE SPARE TIRE WAS HANGING AND WAS EASILY PULLED OUT BY HAND. THE STRUCTURE THAT HOLDS THE SPARE TIRE IN PLACE IS BLOCKED BY THE SPARE TIRE AND DOES NOT GET WASHED, CREATING AN AREA WHERE THE DIRT AND SALT ACCUMULATE. THIS EASILY COULD HAVE FALLEN OFF ON THE HIGHWAY.   *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10690045,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/09/2015",
+    "dateComplaintFiled": "02/23/2015",
+    "vin": "2GCEK13T261",
+    "components": "AIR BAGS,SERVICE BRAKES",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING AT APPROXIMATELY 15 MPH, THE BRAKE PEDAL WAS DEPRESSED AND FAILED TO RESPOND. AS A RESULT, THE CONTACT CRASHED INTO A TREE AND THE AIR BAGS FAILED TO DEPLOY. A POLICE REPORT WAS NOT FILED AND THERE WERE NO INJURIES REPORTED. THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC WHERE IT WAS DIAGNOSED THAT THE BRAKE LINE WAS RUSTED AND NEEDED TO BE REPLACED. THE VEHICLE WAS REPAIRED. THE MANUFACTURER WAS NOT NOTIFIED OF THE FAILURE. THE FAILURE MILEAGE WAS 130,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10673005,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/24/2014",
+    "dateComplaintFiled": "01/16/2015",
+    "vin": "1GCEK14T06Z",
+    "components": "SERVICE BRAKES",
+    "summary": "STOPPING THE TRUCK IN FRONT OF MY GARAGE WHEN THE BRAKE PEDAL WENT ALMOST TO THE FLOOR. I INSPECTED BELOW THE TRUCK AND NOTED FLUID LEAKING FORWARD OF THE ABS MODULE. I STILL HAD PARTIAL BRAKES AND WAS ABLE TO TAKE IT THE FEW MILES DOWN THE ROAD TO MY MECHANIC.  HE INSPECTED ALL MY BRAKE LINES AND ENDED UP REPLACING THEM ALL AS THEY WERE SHOWING THE SAME PITTING AND CORROSION PROBLEMS AS THE ONE THAT BURST.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10662914,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/14/2014",
+    "dateComplaintFiled": "12/08/2014",
+    "vin": "1GCEK19V76Z",
+    "components": "EXTERIOR LIGHTING",
+    "summary": "THE REAR TAIL LIGHT ASSEMBLY IS BREAKING OUT OF THESE PICKUP TRUCKS BECAUSE OF A WEAK DESIGN TO SECURE THE LIGHT ASSEMBLY IN PLACE. THE PLASTIC CLIPS ON THE SIDE OF THE LIGHT ASSEMBLY THAT ATTACHES TO THE SMALL METAL CLIP AND SCREW BREAKS OFF ALLOWING THE LIGHT ASSEMBLY TO FALL OUT OF THE TRUCK BED AND HANG BY THE REAR LIGHT WIRING HARNESS.  WHILE DRIVING THE TRUCK IT STRIKES A POTHOLE OR ROUGH PLACE IN THE ROAD THE PLASTIC CLIPS BREAK AND THE TAIL LIGHT ASSEMBLY FALLS OUT OF THE TRUCK.  I HAVE SEEN SEVERAL TRUCKS WITH THE REAR LIGHT ASSEMBLY TAPED UP TO SECURE THE LIGHTS. THIS IS VERY EXPENSIVE TO REPLACE THIS LIGHT ASSEMBLY.   *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10661014,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/25/2014",
+    "dateComplaintFiled": "11/25/2014",
+    "vin": "1GCEK19V66E",
+    "components": "SERVICE BRAKES",
+    "summary": "VEHICLE LOST BRAKES DUE TO CORRODED STEEL BRAKE LINES.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10652797,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/08/2012",
+    "dateComplaintFiled": "11/05/2014",
+    "vin": "",
+    "components": "SERVICE BRAKES",
+    "summary": "TL*  THE CONTACT OWNS A 2006 CHEVROLET SILVERADO. THE CONTACT STATED THAT WHILE DRIVING AT VARIOUS SPEEDS, THE BRAKE PEDAL WAS DEPRESSED AND FAILED TO RESPOND WITHOUT WARNING. THE VEHICLE WAS TAKEN TO A DEALER. THE TECHNICIAN DIAGNOSED THAT THE RIGHT AND LEFT WHEEL HUB ASSEMBLY NEEDED TO BE REPLACED. THE VEHICLE WAS REPAIRED. THE MANUFACTURER WAS NOTIFIED OF THE FAILURE. THE FAILURE MILEAGE WAS 45,000. THE VIN WAS UNAVAILABLE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10650247,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/18/2014",
+    "dateComplaintFiled": "10/27/2014",
+    "vin": "2GTEK19B461",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "FIRST THE RADIO DOES TURN OFF SOMETIME  WHEN OPENING THE DOOR . THEN I HAVE TO REPLACE THE HEATER FAN RESISTER EVERY THREE TO FOUR MONTHS BECAUSE IT BURNS OUT  WHILE I DRIVE I CAN,T USE DEFROSTER  OR ANY TEMP. OPTIONC.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10649309,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/18/2014",
+    "dateComplaintFiled": "10/22/2014",
+    "vin": "",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE LINES BLEW FRONT AND REAR WHEN A MOTORCYCLE IN FRONT OF ME SLAMMED HIS BRAKES IN AN EMERGENCY STOP. LUCKILY HE WAS TOWARDS THE SIDE OF THE ROAD, I SLAMMED MY BRAKES AND MY PEDAL WENT TO THE FLOOR, I QUICKLY SWERVED AND DOWNSHIFTED AND EBRAKED AND MIRACULOUSLY WAS ABLE TO COME TO A SWERVING STOP AVOIDING COLLISION BUT IT COULD HAVE BEEN MUCH WORSE IF I HADN'T BEEN ABLE TO REACT SO QUICKLY. MY TRUCK IS VERY LOW MILEAGE AND METICULOUSLY MAINTAINED, I HAVE OWNED IT SINCE 2009. THERE AREN'T ANY OTHER CARS OUT THERE THAT WOULD HAVE A BRAKE LINE FAILURE WITHIN 8 YEARS AND ONLY 64K MILES, I'M VERY UPSET OVER WHAT HAPPENED.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10637626,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/01/2014",
+    "dateComplaintFiled": "09/19/2014",
+    "vin": "2GCEK13Z461",
+    "components": "SERVICE BRAKES",
+    "summary": "I WAS DRIVING DOWN MY DRIVEWAY AND ATTEMPTED TO STOP BEFORE PULLING OUT ONTO MY STREET AND THE PEDDLE WENT TO THE FLOOR AND TRUCK DIDN'T STOP UNTIL I WAS IN THE MIDDLE OF THE ROAD. THANKFULLY THERE WASN'T ANY TRAFFIC AT THE TIME. PRIOR TO THIS INCIDENT THERE WASN'T ANY SIGNS OF POSSIBLE BRAKE ISSUES.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10631606,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/01/2014",
+    "dateComplaintFiled": "09/08/2014",
+    "vin": "",
+    "components": "TIRES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 2500 THAT WAS EQUIPPED WITH BF GOODRICH COMMERCIAL T/A TIRES, SIZE LT265/75R16. THE CONTACT STATED THAT THREE OF THE FOUR TIRES EXPERIENCED TREAD SEPARATION WITHIN THE PAST SIX MONTHS. EACH TIRE NEEDED TO BE REPLACED, EXCEPT FOR THE FRONT PASSENGER SIDE TIRE. THE MANUFACTURER WAS NOT NOTIFIED. THE VIN WAS UNKNOWN. THE TIRE FAILURE MILEAGE WAS APPROXIMATELY 20,000. THE VEHICLE FAILURE MILEAGE WAS 180,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "BFGOODRICH",
+      "productModel": "LT265/75R16 123Q COMMERCIAL T/A A/S LRE TL GO",
+      "size": "LT265/75R16",
+      "manufacturer": "Michelin North America, Inc."
+     }
+    ]
+   },
+   {
+    "odiNumber": 10625922,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/30/2012",
+    "dateComplaintFiled": "08/18/2014",
+    "vin": "2GCEK19B561",
+    "components": "SEATS",
+    "summary": "AFTER READING AN ARTICLE ABOUT A PARAPLEGIC WOMAN WHO GOT SEVERELY BURNED BY HER FRIENDS SUBURBAN'S HEATED SEATS, I FIND IT ESSENTIAL TO REPORT THAT I'VE ALWAYS FOUND THAT MY DRIVERS HEATED SEAT SOMETIMES GET EXTREMELY HOT. FORTUNATELY, I HAVE BEEN ABLE TO TURN THEM OFF BEFORE ANY INJURIES.     THE WOMAN REPORTED NOT KNOWING HOW HER HEATED SEAT GOT TURNED ON. IF HER FRIENDS VEHICLE IS LIKE MINE, AN MANY OTHERS WHO HAVE COMPLAINED ON MULTIPLE OPEN FORUM WEBSITES, THE HEATED SEATS IN MANY OF CHEVROLET'S TRUCKS AND SUVS ARE KNOWN TO TURN ON  THEIR OWN. I HAVE HAD TO UNPLUG MY SEATS DUE TO THE HEATER TURNING ON ERRATICALLY AND CYCLING THROUGH THE 3 HEAT LEVELS ON THEIR OWN. IT HAS BEEN REPORTED ON MULTIPLE WEBSITES THAT PEOPLE HAVE COMPLAINED TO GM ABOUT THIS ISSUE AND PEOPLE WHOSE VEHICLE WERE NOT COVERED UNDER WARRANTY HAVE BEEN FORCED TO PURCHASE A VERY EXPENSIVE DOOR SWITCH ASSEMBLY.     ALTHOUGH NOT A SAFETY ISSUE TO ME, I CAN SEE HOW THIS ERRATIC BEHAVIOR OF THE HEATED SEATS AND THE POTENTIAL FOR EXTREMELY HIGH TEMPERATURES COULD BE A DANGER TO SOMEBODY WITHOUT ALL THE SENSATIONS IN THEIR LOWER HALF.     I HOPE THAT THIS REPORT WILL HELP WITH ANY STATISTICAL ANALYSIS OF HEATED SEAT PROBLEMS THE NHTSA ACCOMPLISHES. AND I HOPE THE ISSUE IS RESOLVED BY GM.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10618909,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/01/2013",
+    "dateComplaintFiled": "08/05/2014",
+    "vin": "1GCEK19B46E",
+    "components": "SUSPENSION,STRUCTURE,SERVICE BRAKES",
+    "summary": "I HAVE FOUND THAT THE STEEL LINES RUNNING ALONG THE FRAME RAILS ARE RUSTING AND FOUND A PATCH IN ONE PLACE AND THE POSSIBILITY OF MORE LEAKS HAPPENING.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10616140,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/24/2014",
+    "dateComplaintFiled": "07/24/2014",
+    "vin": "1GCEK19B46Z",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKES SEEMED SOFT WHILE DRIVING ON MOUNTAIN ROADS YESTERDAY.  THIS MORNING PUDDLE UNDER THE DRIVER SIDE DOOR AND BRAKES WENT TO THE FLOOR.  NO BRAKE WARNING LIGHTS CAME ON.  HOUR LATER WHEN TOW TRUCK CAME, MOVED TRUCK FOR TOWING AND BRAKE WARNING LIGHT CAME ON.  IT DID NOT WANT TO STOP WITH BRAKES - ROLLED TO STOP.  HAD IT TOWED TO DEALER WHO IS CHECKING FOR THE REASON FOR THE LEAK.  NOT REPAIRED YET - WAITING FOR DEALER TO GET BACK TO ME.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10609256,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/11/2014",
+    "dateComplaintFiled": "07/09/2014",
+    "vin": "3GCEK14Z86G",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING 10 MPH, THE BRAKE PEDAL WAS DEPRESSED AND FAILED TO RESPOND.  THE CONTACT DEPRESSED THE BRAKE HARDER AS A RESULT, THE BRAKE LINES FRACTURED AND THE BRAKE FLUID WAS LEAKING. THE CONTACT DISCOVERED THAT THERE WAS RUST UNDER THE VEHICLE WHERE THE BRAKE LINES WERE LOCATED. THE VEHICLE WAS NOT DIAGNOSED OR REPAIRED.  THE MANUFACTURER WAS NOT MADE AWARE OF THE PROBLEM. THE APPROXIMATE FAILURE MILEAGE WAS 64,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10597892,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 3,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/07/2011",
+    "dateComplaintFiled": "06/12/2014",
+    "vin": "1GCEC19Z16Z",
+    "components": "AIR BAGS",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING APPROXIMATELY 60 MPH, HE CRASHED INTO A STOPED VEHICLE ON THE HIGHWAY AND THE AIR BAGS FAILED TO DEPLOY. A POLICE REPORT WAS FILED. THE VEHICLE WAS DESTROYED. THE CONTACT AND TWO PASSENGERS IN THE SECOND VEHICLE WERE TRANSPORTED TO A HOSPITAL FOR TREATMENT OF INJURIES. THE MANUFACTURER WAS MADE AWARE OF THE FAILURE. THE FAILURE AND CURRENT MILEAGE WAS 85,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10594423,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/27/2014",
+    "dateComplaintFiled": "05/27/2014",
+    "vin": "1GCEK19Z16Z",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE PEDAL WENT ALL THE WAY TO THE FLOOR. LATER ON, THE INFORMATION CONSOLE DISPLAYED A SERVICE BRAKE SYSTEM MESSAGE. THE BRAKE LINES ARE SO RUSTED OUT THAT THEY ARE NOW LEAKING BRAKE FLUID.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10588992,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/15/2013",
+    "dateComplaintFiled": "05/16/2014",
+    "vin": "3GCEC14Z06G",
+    "components": "FUEL SYSTEM, GASOLINE,ELECTRICAL SYSTEM",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT THE SERVICE ENGINE WARNING LIGHT ILLUMINATED INTERMITTENTLY. THE VEHICLE WAS TAKEN TO A DEALER, WHO CLEARED THE CODE FROM THE COMPUTER BUT THE FAILURE RECURRED. ADDITIONALLY, THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC WHO DIAGNOSED THAT THE SOLENOID EVAPORATION EM HAD BEEN MODIFIED AND THAT THE SOLENOID EVAPORATION EM, THE CANISTER EVAPORATION EMI, THE SOLENOID, THE GAS CAP, THE CANISTER PURGE, THE FUEL TANK PRESSURE SENSOR, AND THE TUBING NEEDED TO BE REPAIRED. THE VEHICLE WAS REPAIRED. THE MANUFACTURER WAS NOTIFIED OF THE FAILURE. THE APPROXIMATE FAILURE MIELAGE WAS NOT AVAILABLE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10586371,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/23/2014",
+    "dateComplaintFiled": "05/03/2014",
+    "vin": "3GCEK14V26G",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE PEDAL BECAME SPONGY WHILE DRIVING. UPON REAPPLYING THE BRAKES, PEDAL WENT STRAIGHT TO THE FLOOR AND VEHICLE CREEPED TO A STOP. UPON INSPECTION, SAW BRAKE FLUID ON GROUND AND SPEWING OUT FROM BRAKE LINES BY DRIVER'S REAR SIDE. HAD VEHICLE TOWED TO DEALERSHIP, WHERE THEY SAID THAT ALL OF THE BRAKE LINES WERE RUSTED OUT.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10584493,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/17/2013",
+    "dateComplaintFiled": "04/23/2014",
+    "vin": "2GCEC19N761",
+    "components": "SEATS",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT THE HEATED SEATS WOULD SPORADICALLY AND INDEPENDENTLY ACTIVATE WITHOUT WARNING. THE CONTACT STATED THAT WHEN THE FAILURE OCCURRED, THE HEATED SEAT FUNCTION COULD NOT BE DEACTIVATED. THE VEHICLE WAS TAKEN TO THE DEALER WHERE THE TECHNICIAN DIAGNOSED THAT THE HEATED SEAT SWITCH WAS DEFECTIVE AND NEEDED TO BE REPLACED. THE VEHICLE WAS REPAIRED BUT THE FAILURE RECURRED. THE MANUFACTURER WAS MADE AWARE OF THE FAILURE. THE VEHICLE WAS NOT REPAIRED. THE FAILURE MILEAGE WAS 110,000 AND THE CURRENT MILEAGE WAS 114,937.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10577220,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/18/2007",
+    "dateComplaintFiled": "04/03/2014",
+    "vin": "3GCEC14X66G",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING APPROXIMATELY 40 MPH, THE VEHICLE STALLED WITHOUT WARNING. THE VEHICLE WAS TOWED TO A PRIVATE MECHANIC WHERE UNKNOWN REPAIRS WERE MADE TO THE VEHICLE. THE MANUFACTURER WAS NOTIFIED OF THE FAILURE. THE VEHICLE WAS NOT REPAIRED. THE APPROXIMATE FAILURE MILEAGE WAS 3,000 AND THE CURRENT MILEAGE WAS 36,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10572947,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 2,
+    "dateOfIncident": "11/10/2006",
+    "dateComplaintFiled": "03/17/2014",
+    "vin": "2GCEC13V361",
+    "components": "STEERING,AIR BAGS,STRUCTURE",
+    "summary": "MY 16 YR OLD SON AND 12 YR OLD SON WERE COMING HOME FROM SCHOOL ON 11/10/2006, MY 16 YR OLD WAS DRIVING, HE TOOK DRIVERS ED AND PASSED THE CLASS WITH AN A+. AND WHEN HE TOOK HIS DRIVING PART OF THE TEST HE PAST WITH A PERFECT SCORE THE FIRST TIME. HE ALSO RACED GOKARTS, SO HE KNEW HOW TO CONTROL VEHICLES AND PREVENT WRECKS. WHEN THE WRECK HAPPENED, THE TRUCK JUST WENT UP AN EMBANKMENT, AND WENT THROW THE AIR AND HIT A TREE AND PEALED THE ROOF BACK LIKE IT WAS A TIN CAN. THERE WAS NO SKID MARKS, THE TIRE TRACKS WENT STRAIGHT UP THE BANK, LIKE THE STEERING WHEEL WAS LOCKED. AND NOT ONE AIR BAG OPENED. THEY WERE LESS THAN A 1/4 OF A MILE FROM HOME. I WAS AT THE BUS STOP WAITING ON MY DAUGHTER, I HEARD THE WRECK AND THE ALARM FROM THE TRUCK WAS GOING OFF. I WENT TO THE SITE AND THE ALARM WAS STILL GOING OFF, AND THE STEERING WHEEL WAS LOCKED. MY 12YR OLD DIED ON SITE, MY 16 YR OLD DIED 4 DAYS LATER. I HAVE KNOWN SOMETHING CAUSED THE WRECK, BUT NOT SURE WHAT UNTIL NOW. NOW I KNOW WITH ALL MY HEART THE SWITCH LOCKED THE STEERING AND ALSO MADE THE AIR BAGS NOT WORK.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10565174,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/18/2013",
+    "dateComplaintFiled": "02/20/2014",
+    "vin": "2GCEK19B261",
+    "components": "VEHICLE SPEED CONTROL,SERVICE BRAKES",
+    "summary": "THE WHEEL SPEED SENSOR FOR THE ABS SYSTEM IS AFFECTED ON MULTIPLE TRUCKS CHEVY PRODUCED FROM 99-06. THIS CAUSES THE BRAKING BELOW 10 MPH TO CAUSE PULSATION AND ABS MALFUNCTIONING CAUSING ME TO ALMOST REAR END VEHICLES AND BE UNABLE TO SLOW DOWN CORRECTLY. CHEVY KNOWS OF THE ISSUE YET IT IS NOT A RECALL FOR MY VEHICLE.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10560496,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/03/2013",
+    "dateComplaintFiled": "01/18/2014",
+    "vin": "1GCHK23U56F",
+    "components": "SERVICE BRAKES",
+    "summary": "I WAS PREPARING TO SLOW DOWN AS I APPROACHED MY DRIVEWAY. WHEN I APPLIED MY VEHICLE'S BRAKES, THE BRAKE PEDAL WENT COMPLETELY TO THE FLOOR. MY VEHICLE DID NOT SLOW DOWN AND I HAD TO UTILIZE ME EMERGENCY BRAKE AND ALSO SHIFT INTO A LOWER GEAR IN ORDER TO SLOW DOWN. I WAS UNABLE TO SLOW DOWN ENOUGH TO SAFELY MAKE A TURN AND SUBSEQUENTLY MY VEHICLE TRAVELLED THRU A DITCH AREA AND CAME TO A STOP IN MY FRONT YARD. COMPLETING A CHECK OF MY VEHICLE'S BRAKE SYSTEM, I LEARNED THAT MY MASTER CYLINDER WAS COMPLETELY EMPTY. I HAD MY VEHICLE TOWED TO A LOCAL GARAGE WHERE I WAS TOLD THE VEHICLE'S COMPLETE BRAKING SYSTEM LINES HAD RUSTED AWAY CAUSING ALL BRAKE FLUID LOSS AND NEEDED TO BE REPLACED. ALL BRAKES LINES WERE REPLACED FROM THE MASTER CYLINDER TO THE ABS MODULE AND THEN TO EACH BRAKE SYSTEM AT THE WHEEL. THE COST OF THE WORK WAS $598.00. MY VEHICLE IS A 2006 MODEL YEAR AND IS IN EXCELLENT SHAPE, HOWEVER I'M VERY UNHAPPY WITH THE BRAKING FLUID LINES FAILING WITH ONLY 52,500 MILES ON MY VEHICLE. I DON'T UNDERSTAND WHY THERE HAS BEEN NO SAFETY RECALL NOTICE ON THE PART OF GENERAL MOTORS. THE LOCAL DEALERSHIP REFUSED TO ASSIST ME WITH THE MATTER AND AT THIS TIME I'M COMPLETING THIS COMPLAINT. THE NATIONAL HIGHWAY TRANSPORTATION SAFETY ADMINISTRATION NEEDS TO TAKE IMMEDIATE ACTION UPON GENERAL MOTORS TO ENSURE HIGHER QUALITY OF BRAKE LINES ARE INSTALLED INSTEAD OF SUBSTANDARD BRAKE LINES. I WAS LUCKY THAT I WAS NOT INVOLVED IN A MORE SERIOUS ACCIDENT/INCIDENT WITH THE BRAKES FAILING. I WOULD ALSO LIKE TO SEE GENERAL MOTORS REIMBURSE ME IN FULL FOR THE COST OF THE REPAIRS.   *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10555919,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/12/2013",
+    "dateComplaintFiled": "12/13/2013",
+    "vin": "",
+    "components": "SERVICE BRAKES, HYDRAULIC,FUEL/PROPULSION SYSTEM",
+    "summary": "BRAKE LINES RUSTED COMPLETELY THROUGH AND BLEW OUT WHILE BRAKING AND LOST ALL PRESSURE. FUEL LINES ARE SEVERELY RUSTED.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10552298,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/14/2013",
+    "dateComplaintFiled": "11/14/2013",
+    "vin": "",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE LINE FAILURE. RUSTY BRAKE LINES. LEAVING FLUID ON GROUND ALMOST HITTING BUILDING.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10547099,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/05/2013",
+    "dateComplaintFiled": "10/07/2013",
+    "vin": "1GCEK19V866",
+    "components": "SERVICE BRAKES",
+    "summary": "UPON DRIVING HOME ON MY STREET MY BRAKE PEDAL WENT TO THE FLOOR. HAVE BREAK LINE CORRODED AND LEAKING BELOW DRIVER SIDE DOOR. WAS ABLE TO STOP SAFELY AS I WAS ON A RESIDENTIAL ROAD WITH A LOW SPEED LIMIT.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10545566,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/16/2012",
+    "dateComplaintFiled": "09/26/2013",
+    "vin": "1GCHK23D16F",
+    "components": "SERVICE BRAKES",
+    "summary": "DRIVING HOME FROM STORE ONLY TO HAVE A VEHICLE STOP SHORT IN FRONT OF ME. APPLIED BRAKES AND TO MY SURPRISE THE PEDAL WENT TO THE FLOOR. LUCKILY I HAD ROOM TO MANEUVER AROUND TRAFFIC AND AVOID AN ACCIDENT. VEHICLE WAS TOWED TO REPAIR SHOP AND I WAS TOLD LEFT FRONT BREAK LINE RUSTED OUT. I PURCHASED THIS VEHICLE NEW AND I CAN ATTEST THAT NO UNUSUAL CIRCUMSTANCES OCCURRED TO WARRANT BRAKE LINE RUSTING OUT. MOVING FORWARD 16 MONTHS I WAS LEAVING THE HOUSE ONLY TO HAVE BRAKES GO TO THE FLOOR. VEHICLE TOWED TO CHEVY DEALER. DEALER TELLS ME ALL BRAKE LINES RUSTED BADLY (EXCEPT ONE PREVIOUSLY REPLACED) AND IN NEED OF REPLACEMENT TO THE TUNE OF $2700.00. GOOD THING I WAS NOT DRIVING OR WORSE YET PULLING MY 8000 POUND CAMPER. IS IT GOING TO TAKE SOME ONE GETTING KILLED BEFORE CHEVY IS MADE TO ADMIT THEY HAVE A SERIOUS SAFETY ISSUE WITH THESE BRAKE LINES.   *JS",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10542394,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/07/2013",
+    "dateComplaintFiled": "09/07/2013",
+    "vin": "1G0EK19206E",
+    "components": "SERVICE BRAKES",
+    "summary": "MY WIFE WAS DRIVING MY TRUCK A 2006 SILVERADO AND SAID THE BRAKE LIGHT CAME ON SO I FILLED IT UP DIDN'T THINK MUCH OF IT DID A QUICK LOOK DIDN'T SEE ANYTHING 2 WEEKS LATER SHE SAID IT WAS ON AGAIN SO I FILLED IT UP AGAIN AND THIS TIME DID A THOROUGH INSPECTION CHECKED THE MASTER CYLINDER, BOOSTER STARTED CHECKED EACH CALIPER AND NOTHING SO I GOT UNDER THE TRUCK AND ITS LEAKING FROM THE MIDDLE OF THE TRUCK UNDER THE DRIVERS SEAT THE BRAKE LINES ARE ALL RUSTY. I DO ALL OF MY WORK ON MY CARS BUT THIS LOOKS RIDICULOUS WHERE DO YOU START RIP THEM ALL OUT AND REPLACE ALL? THEY ARE ON TOP OF THE FRAME RAIL WHICH LOOK IMPOSSIBLE TO GET TO IT LOOKS LIKE ITS GOING TO BE A LOT OF MONEY IS THERE A RECALL FOR THIS? I HOPE SOME CAN HELP ME OUT THE TRUCK IS VERY CLEAN ESPECIALLY UNDERNEATH THAT'S THE ONLY THING RUSTED OUT OF EVERYTHING. *LN",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10535693,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/15/2013",
+    "dateComplaintFiled": "08/16/2013",
+    "vin": "2GCEK13Z461",
+    "components": "SERVICE BRAKES",
+    "summary": "COMING UP TO TRAFFIC SIGNAL AND BRAKE PEDAL WENT TO THE FLOOR. BRAKE LINE RUSTED OUT. STOPPED BY SLAMMING IT INTO 1ST GEAR AND USING THE PARKING BRAKE. VERY DANGEROUS!  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10514332,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/30/2013",
+    "dateComplaintFiled": "05/30/2013",
+    "vin": "",
+    "components": "SERVICE BRAKES",
+    "summary": "PULLING TRUCK OUT OF GARAGE THE BRAKE PEDAL WENT TO THE FLOOR.  UPON EXAMINATION THE BRAKE LINE HAD BLOWN A HOLE THRU THE RUSTED BRAKE LINES.  ALL OF THE BRAKE LINES THAT ARE NOT COATED ARE RUSTED AND INTEGRITY OF THE METAL IS POOR.  HAD TO HAVE ALL BRAKE LINES REPLACED FOR A SUM OF $900..  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10504300,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/19/2013",
+    "dateComplaintFiled": "03/24/2013",
+    "vin": "1GCHK29U26E",
+    "components": "STEERING,STRUCTURE,SERVICE BRAKES,ENGINE",
+    "summary": "VEHICLE UNDER CARRIAGE LOOKS MORE LIKE A 30 YEAR OLD VEHICLE. BRAKES LINES HAVE FAILED CAUSING EXTENDED STOPPING DISTANCE OR SWERVING OFF ROAD TO AVOID COLLISION. OIL COOLER LINED RUPTURED AND LEAKED OIL ON EXHAUST MANIFOLD, A POTENTIAL FIRE HAZARD, ESPECIALLY WHEN ALL THE EXHAUST MANIFOLDS ROTTED AS WELL SO HOT EXHAUST GASES ARE NOT DIRECTED OUT THE EXHAUST, ALSO A CONCERN FOR POISONING OCCUPANTS WITH TOXIC EXHAUST GASES . POWER STEERING FITTINGS ROTTED CAUSING LOSS OF STEERING. GM IS USELESS, WHEN I CONTACTED THEM THEY SAID IT IS THE ENVIRONMENT. I ASKED THEM WHY A TOYOTA AND ACURA, BOTH 8 YEARS OLDER SHOWED NO SUCH FAILURES OR EVEN SIGNS OF RUST ON CRITICAL COMPONENTS. GM RESPONDED THAT THEY COULDN'T ANSWER THAT QUESTION. HMMM, I WONDER WHY. IN 39 YEARS OF DRIVING, IT IS THE MOST I EVER PAID FOR A VEHICLE, 48,000 DOLLARS, AND THE MANUFACTURER REFUSES ANY ASSISTANCE. THAT'S THE THANKS FOR BAILING THEM OUT. IT HAS ALSO HAD WIRES TO BLOWER MOTOR BURN, REAR BRAKE ROTORS ROTTED AWAY AT 22,000 MILES, GROUND WIRES UNDER HOOD HAVE ROTTED AND FALLEN OF... MORE POTENTIAL HAZARDS, A/C COMPRESSOR SEIZED A CAME APART. I COULD GO ON AND ON. THERE NEEDS TO BE A SERIOUS INVESTIGATION INTO GM AND.THE POOR QUALITY AND LACK OF CONCERN FOR THE SAFETY OF THE PUBLIC. IT IS BY FAR THE WORST VEHICLE I HAVE OWNED, EVER.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10502464,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/11/2013",
+    "dateComplaintFiled": "03/12/2013",
+    "vin": "1GCHK23D36F",
+    "components": "STEERING,POWER TRAIN,SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 2500. THE CONTACT STATED THAT WHILE SHIFTING INTO DRIVE, THE BRAKES AND THE POWER STEERING FAILED WITHOUT WARNING. THE VEHICLE WAS NOT TAKEN TO THE DEALER. THE MANUFACTURER WAS NOT MADE AWARE OF THE FAILURE. THE VEHICLE WAS NOT REPAIRED. THE APPROXIMATE FAILURE AND CURRENT MILEAGE WAS 89,000.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10495309,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/30/2013",
+    "dateComplaintFiled": "01/30/2013",
+    "vin": "1GCHK24UX6E",
+    "components": "SERVICE BRAKES",
+    "summary": "AT THE WORST POSSIBLE TIME WITH ICY ROADS AND SNOW. I WAS ON MY DRIVEWAY TRYING TO GET TO THE TOP OFF IT WHEN I LOST TRACTION. I STOPPED AND APPLIED THE BRAKES. I STARTED TO BACK DOWN THE DRIVE WHEN THE PEDDLE FELL TO THE FLOOR CAUSING THE TRUCK TO GO VIOLENTLY OUT OF CONTROL AND CRASH DOWN OVER AN EMBANKMENT. THERE WAS NO WARNING, JUST TOTAL LOSS OF BRAKES BOTH FRONT AND REAR. MECHANIC SAYS THE LINES BLEW APART FROM RUST.   *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10492935,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/04/2012",
+    "dateComplaintFiled": "01/14/2013",
+    "vin": "1GCHK23U16F",
+    "components": "SERVICE BRAKES",
+    "summary": "FIRST TIME BRAKE LINE BROKE AT DEALERS PARKING LOT. LINE REPAIRED  TWO WEEKS LATER WHILE STOPPING FOR RED LIGHT ANOTHER BRAKE LINE RUPTURED   MONTH LATER WHILE ATTEMPTING TO STOP FOR VEHICLE STOPPED IN FRONT ANOTHER BRAKE LINE BURST MINOR COLLISION NO DAMAGE.   DEALER AT THIS TIME REPLACED ALL BRAKE LINES IN VEHICLE AS I REFUSED TO OPERATE THE VEHICLE WITHOUT EVERY LINE REPLACED PERIOD.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10486659,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/28/2012",
+    "dateComplaintFiled": "12/01/2012",
+    "vin": "1GCEK19T86E",
+    "components": "SERVICE BRAKES",
+    "summary": "WHILE DRIVING 2006 CHEVY SILVERADO PICK UP TRUCK, MY WIFE EXPERIENCED SUDDEN AND TOTAL BRAKE FAILURE.  WHEN SHE PRESSED ON BRAKES TO SLOW VEHICLE, PEDAL FELL TO FLOOR AND BRAKES WERE UNRESPONSIVE.  MY WIFE BARELY AVOIDED AN ACCIDENT AND PULLED INTO SHOPPING CENTER.      AFTER ARRIVING AT SCENE TO RETRIEVE MY WIFE, I CHECKED BRAKE FLUID LEVEL, WHICH WAS BELOW \"MINIMUM\". I ADDED A FULL CAN OF BRAKE FLUID, AND HAD HER PRESS BRAKES WHILE VEHICLE WAS STATIONARY. I COULD HEAR HISSING, AND SAW LIQUID SPRAY ESCAPE UNDER PRESSURE FROM UNDER HOOD.    MECHANIC LATER INFORMED ME THAT BRAKE LINE FOR FRONT BRAKES WAS RUSTED THROUGH AND BRAKES FAILED WHEN SYSTEM PRESSURE FROM APPLYING BRAKES BURST THE RUSTED LINE.  HE SAID MY WIFE WAS LUCKY SHE DIDN'T CRASH OR WORSE.  HE ADVISED ME THAT ENTIRE UNDERCARRIAGE WAS VERY RUSTED AND OTHER PARTS WERE SO RUSTED THAT IN ORDER TO BLEED AIR FROM BRAKE SYSTEM, THEY HAD TO REPLACE RUSTED CALIPERS.      I AM CONCERNED ABOUT SAFETY OF THIS VEHICLE AND BASED ON MY REVIEW OF OTHER DRIVERS' COMPLAINTS AND INTERNET FORUMS, IT APPEARS CATASTROPHIC BRAKE FAILURE IS A WIDESPREAD AND PERVASIVE PROBLEM FOR GM SILVERADO VEHICLES.  SEE HTTPS://SITES.GOOGLE.COM/SITE/GMBADBRAKES/    PLEASE INVESTIGATE THIS AS A MATTER OF PUBLIC SAFETY.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10481533,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/15/2006",
+    "dateComplaintFiled": "10/23/2012",
+    "vin": "1GCEK19B36Z",
+    "components": "STEERING",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHILE DRIVING APPROXIMATELY 2 MPH THERE WAS A POPPING SOUND COMING FROM THE STEERING WHEEL. THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC FOR DIAGNOSTIC TESTING. THE MECHANIC APPLIED LUBRICATION TO THE STEERING SHAFT. THE FAILURE CONTINUED AFTER THE LUBRICATION WAS APPLIED. THE CONTACT STATED THERE WAS A MANUFACTURE RECALL FOR THE STEERING BUT HIS VEHICLE WAS NOT INCLUDED IN THE RECALL. THE VEHICLE WAS NOT REPAIRED. THE APPROXIMATE FAILURE MILEAGE WAS 18,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10474229,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/03/2012",
+    "dateComplaintFiled": "09/07/2012",
+    "vin": "1GCHK23D36F",
+    "components": "SERVICE BRAKES",
+    "summary": "BRAKE LINES RUSTED THROUGH, LEAKING FLUID.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10470145,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/29/2012",
+    "dateComplaintFiled": "08/10/2012",
+    "vin": "1GCEK19B06Z",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO. WHILE DRIVING APPROXIMATELY 35 MPH THE BRAKE WARNING LIGHT ILLUMINATED. THE CONTACT DEPRESSED THE BRAKE PEDAL BUT THE VEHICLE WOULD NOT RESPOND. THE CONTACT WAS ABLE TO PARK THE VEHICLE AND UPON EXITING, NOTICED OIL LEAKING FROM UNDER THE VEHICLE. THE VEHICLE WAS TOWED TO THE DEALER FOR DIAGNOSTIC TESTING WHERE THE TECHNICIAN ADVISED THE CONTACT THAT THE BRAKE LINES WERE CORRODED AND WOULD HAVE TO BE REPLACED. THE VEHICLE WAS NOT REPAIRED. THE APPROXIMATE FAILURE MILEAGE WAS 72,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10463386,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/16/2012",
+    "dateComplaintFiled": "06/28/2012",
+    "vin": "1GCEK14V36E",
+    "components": "SERVICE BRAKES",
+    "summary": "TL* CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED WHILE DRIVING 50 MPH THE BRAKE LINE FAILED. THE VEHICLE WAS TAKEN TO THE DEALER WHO REPLACED THE BRAKE LINES. APPROXIMATELY 34,000 MILES LATER, THE FAILURE RECURRED. THE VEHICLE WAS TAKEN BACK TO THE DEALER WHO ADVISED THAT THE FAILURE WAS CAUSED BY SALT AND RUST ON THE BRAKE LINES. THE MANUFACTURER WAS NOTIFIED AND OFFERED NO ASSISTANCE. THE FAILURE MILEAGE WAS 40,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10457192,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/02/2012",
+    "dateComplaintFiled": "05/02/2012",
+    "vin": "1GCJK33D76F",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "ALL BRAKE LINES CORRODED ALSO HAD 2001 CHEVY SILVERADO SAME PROBLEM THIS IS A COMMON GM PROBLEM.          *JS",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10448974,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/21/2012",
+    "dateComplaintFiled": "02/22/2012",
+    "vin": "1GCEK19T767",
+    "components": "VISIBILITY",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT THE PASSENGER SIDE OF THE VEHICLE WOULD BLOW HOT AIR FROM THE VENTS AND THE DRIVER'S SIDE VENTS WOULD BLOW COLD AIR. THE CONTACT TOOK THE VEHICLE TO THE DEALER AND WAS TOLD THAT THE HEATING AND AIR UNIT ACTUATOR NEEDED TO BE REPLACED. THE VEHICLE WAS NOT REPAIRED. THE FAILURE MILEAGE WAS UNKNOWN AND THE CURRENT MILEAGE WAS 69,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10438149,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/27/2011",
+    "dateComplaintFiled": "12/02/2011",
+    "vin": "1GCHK23D36F",
+    "components": "SUSPENSION",
+    "summary": "THE LEFT REAR SHOCK ABSORBER MOUNT TORE COMPLETELY THROUGH AND SEPARATED FROM THE MAIN AXLE HOUSING.  BECAUSE THE HYDRAULIC BRAKE LINE WAS MOUNTED TO THE SHOCK MOUNT, WHEN THE MOUNT FAILED, THE SHOCK ABSORBER EXTENDED FULLY AND RUPTURED THE BRAKE LINE TO THE LEFT REAR WHEEL.  THIS RESULTED IN A TOTAL LOSS OF BRAKES WHILE ATTEMPTING TO EXIT INTERSTATE HIGHWAY 40 AT 65 MPH.  AT NO TIME DID THE DRIVER INFORMATION CENTER ON THE DASH INDICATE A PROBLEM WITH THE BRAKES.  AFTER USING ELECTRIC TRAILER BRAKES TO SLOW AND STOP THE VEHICLE COMBINATION, THE VEHICLE WAS ABLE TO BE MOVED TO A PARKING AREA.  UPON SHUTTING OFF THE IGNITION, A NOTICE CAME ON THE DRIVER INFORMATION CENTER STATING, \"SERVICE BRAKES SOON\".  UPON EXAMINATION, THE MASTER BRAKE RESERVOIR WAS DOWN TO APPROXIMATELY 50%.  THE LEFT REAR SHOCK ABSORBER, THE BRAKE LINE AND THE SHOCK MOUNTING BRACKET WERE ALL HANGING APPROXIMATELY 4\" ABOVE THE PAVEMENT.  THE TRAILER BEING HAULED WAS LESS THAN 1/2 OF THE RATED TOW WEIGHT AND THE VEHICLE HAD BEEN OPERATED ON THE INTERSTATE HIGHWAY SYSTEM FOR ALMOST 5 WEEKS WITH NO OFFROAD OR HEAVY HAULING.  WHEN TEMPORARY REPAIRS WERE MADE AT A WINGFOOT TRUCK CENTER, THE MECHANIC WHO WELDED THE SHOCKMOUNT BACK TO THE AXLE HOUSING INDICATED THAT HE HAD SEEN TWO FAILURES AT THE SAME POINT IN THE PAST 6 MONTHS.  HE THOUGHT THAT ONE WAS A 2007 GMC 2500 HD AND MY 2500 HD CHEVROLET DIESEL.  ACCORDING TO THE SERVICE MANAGER AT LENLYALL CHEVROLET IN AURORA, CO THERE WAS NO FAILURE OF THE BRAKING SYSTEM PROPORTIONING VALVE BECAUSE NONE WAS PRESENT IN THE HYDRO BRAKE SYSTEM INSTALLED ON THE VEHICLE.  ALL OTHER SHOCK MOUNTS WERE EXAMINED AND FOUND TO BE OK.  .  AT THIS TIME GM IS REFUSING TO TAKE ANY FURTHER ACTION DUE TO THE FACT THAT REPAIRS WERE ALREADY TEMPORARILY MADE.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10430634,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/18/2009",
+    "dateComplaintFiled": "10/18/2011",
+    "vin": "",
+    "components": "POWER TRAIN",
+    "summary": "MY 2006 DURMAX DIESEL 2500 TRUCK HAS 3 TRANSMISSION COOLER LINES THAT RUN FROM THE TRANSMISSION TO THE RADIATOR. THESE HOSES HAVE ALUMINUM PIECES ON EACH END AND THEY LEAK OIL AT THE JOINT WHERE THE ALUMINUM JOINS A PIECE OF RUBBER HOSE IN THE CENTRE. THEY CONTINUOUSLY LEAK TRANSMISSION OIL ON THE GROUND AT THIS CRIMP JOIN. THE COLDER THE WEATHER, THE WORSE THESE HOSES LEAK. THERE APPEARS TO BE A SIGNIFICANT PROBLEM WITH THESE AS DETAILED BY DOING A WEB SEARCH.  I PULLED IN MY GARAGE FROM A TRIP AND A FEW MINUTES LATER MY WIFE SAW SMOKE COMING FROM THE GARAGE.  I JUMPED BACK IN AND BACKED IT OUT BEFORE IT ACTUALLY CAUGHT FIRE BUT UPON INSPECTION, THE LEAKING TRANSMISSION FLUID FROM THE LINES HAD GOTTEN ON THE EXHAUST AND STARTED TO SMOKE.  THIS IS A SERIOUS ISSUE THAT GM CONTINUES TO IGNORE.  SOMEONE WILL EVENTUALLY LOSE SIGNIFICANT LIFE OR PROPERTY  IF THIS CONTINUES.  THE REPLACEMENT LINES STARTED LEAKING IN A MERE COUPLE OF WEEKS.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10423903,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/08/2011",
+    "dateComplaintFiled": "09/06/2011",
+    "vin": "2GCEK13Z661",
+    "components": "STEERING,SERVICE BRAKES, HYDRAULIC,WHEELS",
+    "summary": "MY TRUCK HAS HAD 2 SETS OF BRAKES 4 WHEEL SPEED SENSORS ANOTHER SET OF CALIPERS AND NEW TIRES. THE BRAKE LOCKED PULLING MY BOAT THANK GOD IT WAS RAINING OUTSIDE . THE STERRING WHEEL IS SHAKING, I GOT ANOTHER ALINEMENT THAT DID NOT HELP, SO I WENT TO SEE THE WHEELS NEED BALANCED AND IT DID NOT TAKE CARE OF STERRING WHEEL SHAKING. I REALLY DONT LIKE THE MY WATER SPILLING IN THE DRINK HOLER BECAUSE MY TRUCK IS SHAKING. HELP ME IF YOU SEE THIS SOON.  I SEE ALLOT OF PEOPLE OUT THERE IN THE WORLD OF CHEVY THAT HAS THE SAME ISSUSES I HAVE HAD WITH MY TRUCK. EVERY TIME I TURN AROUND I HAVE TO TAKE MY TRUCK TO GET IT REPAIR, ALL OUT OF WARRENTY 5600 MILES. THE NOISE THAT MY STEERING COLUMN MAKES EVERYONE SAYS NOT TO WORRY. MY RIMS ARE SO PITTED ON MY TRUCK IT LOOKS LIKE POOP.YOU KNOW WHAT I PAID $33,000 FOR THIS CHEVY TRUCK AND I DONT LIKE NOISE THAT IS NOT SUSPOSE TO BE THERE/ONE MECHENCIL SAID HE COULED FILL MY COLUMN WITH GREASE BUT THAT WOULD LAST. ITS A JOKE SPENDING THIS MUCH MONEY FOR A BAD LEMON BY CHEVY..  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10414987,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/05/2011",
+    "dateComplaintFiled": "07/25/2011",
+    "vin": "1GCHK29U06E",
+    "components": "ELECTRICAL SYSTEM,EQUIPMENT",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 2500HD. WHILE DRIVING APPROXIMATELY 10 MPH WITH THE AIR CONDITIONER ON, THE CONTACT SMELLED A BURNING ODOR AND SUDDENLY THE AIR CONDITIONER FAILED TO OPERATE. THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC WHO STATED THE AIR CONDITIONER BLOWER RESISTOR AND WIRING HARNESS WOULD NEED TO BE REPLACED. THE VEHICLE WAS REPAIRED. THE MANUFACTURER WAS NOT MADE AWARE OF THE DEFECT. THE APPROXIMATE FAILURE MILEAGE WAS 36,900.    UPDATED 8/30/11 *CN",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10410075,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/20/2008",
+    "dateComplaintFiled": "06/30/2011",
+    "vin": "1GCEK19B16Z",
+    "components": "SUSPENSION",
+    "summary": "2006 SILVERALDO AFTER 36000 MILES BOTH FRONT WHEEL BEARING FAILED THEN AT 105000 LEFT FRONT WHEEL BEARING FAILED AGAIN I DRIVE MAINLY ON HIWAYS VERY LITTLE SIDE ROADS.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10402513,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/20/2010",
+    "dateComplaintFiled": "05/24/2011",
+    "vin": "",
+    "components": "SUSPENSION",
+    "summary": "TL* THE CONTACT OWNS A 2006 GMC SIERRA 2500. WHILE DRIVING APPROXIMATELY 75 MPH, THE CONTACT HEARD A POPPING SOUND WHILE TURNING THE STEERING WHEEL AND AN ABNORMAL GRINDING SOUND WHILE DRIVING AT VARIOUS SPEEDS. THE VEHICLE WAS TAKEN TO AN INDEPENDENT MECHANIC WHERE THE FRONT DRIVER SIDE HUB WAS REPLACED. THE VIN WAS NOT AVAILABLE. THE APPROXIMATE FAILURE MILEAGE WAS 25,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10395195,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/07/2011",
+    "dateComplaintFiled": "04/07/2011",
+    "vin": "1GCHK29U26E",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "ABS ACTIVATION AT SLOW SPEEDS PREVENTING STOPPING OF VEHICLE. DEALER AND GM REFUSED TO PARTICIPATE IN REPAIR, STATED THE SENSORS WERE CONTAMINATED FROM RUST AND THEREFORE NOT DEFECTIVE, THE PROBLEM IS ENVIRONMENTAL AND WE CANNOT ASSIST YOU WITH THE REPAIR.. THERE IS NO ABS WARNING LIGHT COMING ON AND THIS IS IDENTICAL TO THE PROBLEM FOUND ON EARLIER MODELS 1999-2002 WHICH WERE RECALLED. I WAS TOLD I NEED TO REPLACE THE FRONT WHEEL SPEED SENSORS @ A COST OF 460.00 DOLLARS TO CORRECT THE PROBLEM. THIS HAPPENS ALMOST EVERY TIME THE VEHICLE COMES TO A STOP CAUSING IT TO SURGE FORWARD, IT WILL CAUSE A COLLISION..  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10381573,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/01/2010",
+    "dateComplaintFiled": "02/11/2011",
+    "vin": "1GCEK19B86E",
+    "components": "FUEL SYSTEM, GASOLINE",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT WHEN REFUELING THE VEHICLE, GASOLINE BEGAN SPEWING FROM THE FUEL FILLER NECK WHILE REFUELING. THE ONLY WAY THE CONTACT WAS ABLE TO REFUEL THE VEHICLE WAS TO SLOWLY PUMP THE FUEL FOR THREE SECONDS BEFORE ALLOWING THE FUEL TO DRAIN INTO THE TANK FOR APPROXIMATELY 10 SECONDS WITHOUT PUMPING. THE FAILURE RECURRED WHENEVER THE CONTACT ATTEMPTED TO REFUEL THE VEHICLE. THE VEHICLE WAS TAKEN TO AN AUTHORIZED DEALER WHERE THE CONTACT WAS INFORMED THAT THEY WOULD HAVE TO REPOSITION PARTS OF THE FUEL SYSTEM TO REMEDY THE FAILURE. THE VEHICLE WAS NOT REPAIRED. THE FAILURE MILEAGE WAS 80,000 AND THE CURRENT MILEAGE WAS 110,000.     UPDATED 03/29/11  *BF  THE CONSUMER STATED WHILE LETTING THE FUEL DRAIN INTO THE TANK IT BLEW BACK AS IF IT WERE PRESSURIZED. UPDATED 06/12/11    UPDATED 12/28/2011 *LN",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10377146,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/20/2010",
+    "dateComplaintFiled": "01/19/2011",
+    "vin": "1GCEC19T36Z",
+    "components": "WHEELS",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. WHILE DRIVING APPROXIMATELY 60 MPH IN RAINY WEATHER, THE AUTOMATIC BRAKING SYSTEM (ABS) WARNING LIGHT ILLUMINATED. THE CONTACT STATED HE FELT AN UNUSUAL BUMP AND SUDDENLY, THE STEERING WHEEL BECAME EXTREMELY STIFF. THE CONTACT INSPECTED THE VEHICLE AND DISCOVERED THAT THE FRONT DRIVER SIDE WHEEL WAS ABNORMALLY TURNED INWARD. THE VEHICLE WAS TOWED TO AN INDEPENDENT REPAIR SHOP WHERE THE CONTACT WAS INFORMED THAT THE HUB BEARING WAS FRACTURED. BOTH FRONT WHEEL BEARINGS WERE REPLACED. THE MANUFACTURER WAS NOTIFIED AND THE CONTACT WAS TOLD THAT THE VEHICLE WAS NOT INCLUDED IN THE RECALL ASSOCIATED WITH NHTSA CAMPAIGN ID NUMBER: 07E106000, (WHEELS: CAP/COVER/HUB). THE VEHICLE WAS NOT REPAIRED. THE FAILURE MILEAGE WAS 51,000 AND THE CURRENT MILEAGE WAS 51,100.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10373733,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/18/2010",
+    "dateComplaintFiled": "01/02/2011",
+    "vin": "2GCEK13T361",
+    "components": "EXTERIOR LIGHTING,INTERIOR LIGHTING",
+    "summary": "LEFT TURN SIGNAL DOES NOT WORK ALL THE BULBS AND FUSES HAVE BEEN CHECKED AND HAS NO PROBLEM. THE TROUBLE APPEARS TO BE IN THE ELECTRICAL CONNECTION. IT IS DANGEROUS TO DRIVE DUE TO MAKING UNSAFE LEFT TURNS. THE PASSENGER SIDE DOOR INTERIOR LIGHT STAYS ON WHEN ALL OTHERS GO OFF. HAS BEEN REPORTED TO 2 DEALERS AND THEY HAVE DONE NOTHING. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10369917,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/08/2010",
+    "dateComplaintFiled": "12/10/2010",
+    "vin": "1GCEC19V26Z",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500. THE CONTACT STATED THAT AS HE STARTED THE VEHICLE, THE CHECK ENGINE LIGHT WAS ILLUMINATED AND THERE WAS AN UNUSUAL INCREASE IN ENGINE RPMS. THEN, ALL OF THE GAUGES ON THE INSTRUMENT PANEL BEGAN FLUCTUATING ABNORMALLY. THE VEHICLE WAS TAKEN TO AN AUTHORIZED DEALER WHERE THE TECHNICIAN ADVISED THE CONTACT THAT THE INSTRUMENT CLUSTER WOULD NEED REPLACING. THE VEHICLE WAS NOT REPAIRED. THE FAILURE AND CURRENT MILEAGE WAS 69,780.    UPDATED 02/07/11 *BF  UPDATED 02/14/11",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10366055,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/01/2010",
+    "dateComplaintFiled": "11/12/2010",
+    "vin": "1GCJK332X6F",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "2006 CHEVY SILVERADO. CONSUMER STATES PROBLEM WITH ANTI- LOCK BRAKING SYSTEM *TGW  THE CONSUMER STATED WHEN STOPPING A VERY LOW SPEEDS, THE ANTI-LOCK BRAKES WOULD ENGAGE CAUSING A SLIPPING OF THE BRAKES AND ALLOWING THE VEHICLE TO TRAVEL FORWARD ANOTHER 2-3 FEET BEYOND WHERE IT WAS SUPPOSED TO STOP. THE CONSUMER TOOK THE VEHICLE TO A LOCAL REPAIR SHOP WHERE THEY REMOVED AND CLEANED THE ABS SENSORS. THE REPAIR SHOP INFORMED THE CONSUMER A RECALL HAD BEEN ISSUED FOR HER MAKE, MODEL AND YEAR VEHICLE.  THE CONSUMER CONTACTED GM AND WAS TOLD THERE WAS A RECALL ON HIS TYPE OF VEHICLE, BUT HER VEHICLE IDENTIFICATION NUMBER WAS NOT INCLUDED IN THE RECALL. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10361552,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/08/2010",
+    "dateComplaintFiled": "10/21/2010",
+    "vin": "2GCEC13V961",
+    "components": "ENGINE AND ENGINE COOLING",
+    "summary": "I BOUGHT A 2006 CHEVROLET SILVERADO 1500 CREW CAB USED FROM BILL BYRD KIA IN PANAMA CITY FLORIDA ON 03/02/2009 AND WAS TOLD THE VEHICLE WOULD BE COVERED UNDER ANY REMAINING FACTORY WARRANTY, WAS LED TO BELIEVE IT WAS A 5 YEAR/100,000 DRIVE TRAIN WARRANTY. UNFORTUNATELY,.I DID NOT DO MY HOMEWORK ON THAT STATEMENT. THE TRUCK HAD  36,581 MILES AT TIME OF PURCHASE. I HAVE DRIVEN THE TRUCK FOR PERSONAL USE ONLY AND TOOK VERY GOOD CARE AND HAD REGULAR OIL CHANGES PERFORMED. I AM NOW FACING A MOTOR REBUILD. THE ENGINE STARTED MAKING SOME KNOCKING/CRUNCHING SOUNDS FROM THE LOW END AND I'M TOLD THE CAMSHAFT, BEARINGS,OIL PUMP, SEALS, GASKETS, ETC HAVE TO BE REPLACED AT AN ESTIMATED COST OF $3,500. I HAVE CALLED THE CHEVROLET CONSUMER NUMBER I FOUND FOR THEIR CORP OFFICE IN DETROIT AND AM TOLD BY CHEVROLET THAT THIS PARTICULAR TRUCK ONLY HAD A 3 YR/36,000 MILE WARRANTY.SO I AM LEFT PAYING THESE REPAIRS OUT OF POCKET ON A TRUCK LESS THAN 5 YEARS OLD WITH LESS THAN 60,000 MILES. I CERTAINLY FEEL RIPPED OFF AFTER FINANCING THE TRUCK FOR A PERIOD OF 5 YEARS. I HAVE NO CHOICE EXCEPT TO PAY FOR THE REPAIRS SINCE IT WOULD HAVE NO TRADE IN VALUE IN THE CONDITION IT IS IN. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10359926,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/31/2010",
+    "dateComplaintFiled": "10/10/2010",
+    "vin": "1GCEK19Z76Z",
+    "components": "ENGINE AND ENGINE COOLING",
+    "summary": "I OWN A 2006 CHEVROLET SILVERADO WITH THE 5.3 ENGINE.  I PURCHASED MY TRUCK BRAND NEW AND NOW HAVE APPROXIMATELY 115,000 MILES ON IT.  RECENTLY, I NOTICED A KNOCKING SOUND COMING FROM THE ENGINE AND BROUGHT IT TO A GM DEALERSHIP THINKING IT WAS A PULLEY OR OTHER MINOR REPAIR.  INSTEAD, I WAS INFORMED IT WAS A BAD CAM ROCKER ARM ROLLER BEARING.  THEY PROCEEDED TO REPAIR THE ISSUE AND MY TOTAL BILL CAME TO $3,242.84.  I DID SOME RESEARCH ON MY OWN AND FOUND THAT GM HAS BEEN AWARE THAT THIS PART IS DEFECTIVE ON 2005 THROUGH 2007 5.3 ENGINES, HOWEVER, THIS PART HAS NEVER BEEN RECALLED.  WITH THE AMOUNT OF MILES I HAVE ON MY TRUCK (OVER 100,000), IT IS NO LONGER UNDER WARRANTY.  IN MY RESEARCH, I LEARNED THAT THIS PART IS EITHER AN ENGINEERING DEFECT OR A SUPPLIED PART THAT GM DID NOT ADEQUATELY CONTAIN BEFORE SHIPPING THE BAD PRODUCT TO THEIR CUSTOMERS.  AFTER NUMEROUS CONVERSATIONS WITH GM, THEY INFORMED ME THAT THEIR ENGINES BASICALLY DO NOT LAST OVER 115,000.  I HAVE OWNED CHEVROLETS FOR OVER 36 YEARS AND HAVE NOT COME ACROSS ANY ENGINE ISSUES WHICH IS WHY I CONTINUED TO BUY THEM.  EVEN AFTER CONFRONTING GM WITH MY FINDINGS, THEY ARE NOT WILLING TO REIMBURSE ME NOR ARE THEY WILLING TO RECALL THE DEFECTIVE PART. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10356844,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/20/2010",
+    "dateComplaintFiled": "09/21/2010",
+    "vin": "2GCEK19B961",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "A PROBLEM EXIST WITH MY 2006 CHEVROLET SILVERADO 1500 LT. WHEN BRAKING AT LOW SPEEDS, THE LOW SPEED SENSOR CAUSES THE ABS SYSTEM TO ENGAGE. WHEN THE ABS SYSTEM ENGAGES, THE VEHICLE DOES NOT STOP WHERE INTENDED. THE VEHICLE TRAVELS AROUND 5 FEET FURTHER THEN IT WOULD UNDER NORMAL BRAKING CONDITIONS, DEPENDING ON SPEED. THIS HAPPENS ONLY AT LOW SPEEDS(UNDER 10MPH) AND EVERY TIME THE VEHICLE ATTEMPTS TO COME TO A COMPLETE STOP. I HAVE NOT TRIED TO REPAIR THE PROBLEM. I HAVE BEEN TOLD BY A MECHANIC THAT THE LOW SPEED SENSORS ARE DIRTY, AND NEED TO BE CLEANED OR REPLACED. I HAVE FOUND OTHER PEOPLE COMPLAINING OF THIS SAME PROBLEM WITH THIS MODEL OF VEHICLE. I FEEL THIS IS A SAFETY CONCERN, DO TO A POSSIBILITY OF DELAYED BRAKING. ALTHOUGH I HAVE NOT BEEN PERSONALLY INVOLVED IN AN ACCIDENT, I AM CONCERNED THAT THIS PROBLEM EXISTS. DELAYED BRAKING CAN CAUSE A VEHICLE TO BE INVOLVED IN REAR-END COLLISIONS, OR TO UNINTENTIONALLY ENTER INTERSECTIONS. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10351403,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/23/2010",
+    "dateComplaintFiled": "08/24/2010",
+    "vin": "",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "WHILE RUNNING AIR CONDITIONER , I SMELLED SMOKE AND THEN SAW SMOKE COME FROM UNDER THE PASSENGER SIDE DASH. I TURNED OFF THE BLOWER AND THE SMOKE STOPPED. THIS IS VERY UNSAFE. COULD COST SOMEBODY THEIR VEHICLE AND LIFE. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10348316,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/06/2010",
+    "dateComplaintFiled": "08/09/2010",
+    "vin": "",
+    "components": "TIRES",
+    "summary": "DRIVING DOWN THE HIGHWAY AT 65 MPH FRO APPROXIMATELY 2 HOURS.   THE TIRES WERE DELAMINATING AND BLEW.  ONE TIRE EXPLODED, WHILE THE OTHER HAD A BUBBLE (TREAD WAS SEPARATING FROM THE CASING.    BOTH TIRE DOT # BF11KF112606. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "B.F.GOODRICH",
+      "productModel": "UNKNOWN",
+      "size": null,
+      "manufacturer": "B.F. GOODRICH TIRE CO."
+     }
+    ]
+   },
+   {
+    "odiNumber": 10345685,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/27/2006",
+    "dateComplaintFiled": "07/27/2010",
+    "vin": "1GCEC19T26Z",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "TERRIBLE SMELL AND SMOKE NOTICED FROM UNDER DASH WHILE USING THE AC ON HIGH.  THE AIR WAS STILL BLOWING BUT SMOKE STOPPED AFTER I TURNED IT OFF.  I HAD TO ROLE DOWN THE WINDOWS QUICKLY AND PULL OVER.  I WAS NERVOUS THAT THE DASH WAS ON FIRE, BUT IT SEEMED OK TO DRIVE TO THE DEALER.    DEALER REPORTED THAT IT WAS THE BLOWER MOTOR RESISTOR.  SOME RESEARCH ON THE WEB, AND ON HERE, SHOWS THAT IT IS A VERY COMMON AND EXPENSIVE REPAIR.  OPINION OF SEVERAL, INCLUDING ME, IS THAT THIS IS A DESIGN DEFECT THAT COULD RESULT IN A SAFETY ISSUE.  THE INHALED SMOKE DEFINITELY WAS NOT HEALTHY EITHER. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10336172,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/15/2010",
+    "dateComplaintFiled": "06/14/2010",
+    "vin": "",
+    "components": "POWER TRAIN",
+    "summary": "MY 2006 SILVERAUTO WITH THE DURMAX ENGINE AND ALISON TRANSMISSION.  THE TRANSMISSION LINE HAVE BEEN LEAKING.  I HAVE 60,000 MILES ON IT SO THE WARRANTY IS OUT.  WHEN I TOOK IT INTO THE CHEVROLET DEALERSHIP WHERE I PURCHASED THE VEHICLE THEY WOULD NOT COVER THE LEAKS AS PART OF THE DRIVE LINE WARRANTY.  WHEN I PURCHASED THE LINES FROM THE PARTS DEPARTMENT THEY INDICATED THAT THEY WERE SELLING A LOT OF THESE HOSES DUE TO LEAKS.  IF THERE ARE THIS MANY LINES LEAKING I THINK CHEVROLET SHOULD REPLACE THESE FAULTY LINES AT THERE EXPENSE.  ALSO I KNOW OF ONE OTHER 2007 MODEL THAT BURNED OUT THE TRANSMISSION DUE TO THESE LINES.  BECAUSE THE TRANSMISSION FAILED CHEVROLET REPLACED THE TRANSMISSION AND THE LINES. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10326110,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/16/2010",
+    "dateComplaintFiled": "04/17/2010",
+    "vin": "1GCHK29U76E",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "I HAVE AN 06 CHEVY SILVERADO 2500HD EXTRA CAB, I LIVE IN CT. I RECENTLY STARTED EXPERIENCING A PROBLEM WITH THE VEHICLE WHEN SLOWING TO A STOP, THE ABS KICKS ON, WHETHER DRIVING ON WET OR DRY ROADS. I HAD AA WARRANTY WHICH WAS 3 YEAR , 36,000 MILES WHICH THE 3 YEARS EXPIRED LAST OCTOBER AND THE VEHICLE RECENTLY TURNED 37,000 MILES.    I HAVE FOUND MANY SIMILAR COMPLAINTS ONLINE AND THE LOCAL DEALER SEEMS TO KNOW NOTHING OF ANY PROBLEM AND OF COURSE WANTS ME TO BRING THE TRUCK IN FOR A DIAGNOSIS.   THE PROBLEM HAPPENS RANDOMLY, AND IT DEFINITELY INCREASES MY STOPPING DISTANCE. I HAVE CONSIDERED REMOVING THE FUSE FOR THE ABS SYSTEM BUT FEEL I MAY NEED THE ABS IN SOME FUTURE CIRCUMSTANCE. ANY HELP YOU CAN GIVE WOULD BE APPRECIATED. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10320671,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/18/2010",
+    "dateComplaintFiled": "03/18/2010",
+    "vin": "2GCEK13T861",
+    "components": "SERVICE BRAKES, ELECTRIC",
+    "summary": "AT SLOWER SPEEDS, WHEN BRAKING MY ABS ACTIVATES ON DRY, CLEAN PAVEMENT, ALMOST 80% OF THE TIME.  THIS CAUSES MY TRUCK NOT TO BE ABLE TO STOP PROPERLY AND I'M AFRAID THIS IS GOING TO CAUSE AN ACCIDENT.  FROM READING OVER THE INTERNET I HAVE READ THOUSANDS OF COMPLAINTS BY NUMEROUS CHEVROLET VEHICLE OWNERS OF THE SAME COMPLAINT.  MY TRUCK HAS 34,000 MILES AND I DO NOT BELIEVE THAT WHEEL BEARINGS SHOULD HAVE TO BE REPLACED DUE TO AN ISSUE CHEVROLET HAS HAD ON THE MAJORITY OF IT'S VEHICLES FOR ALMOST 10 YEARS. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10314597,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/16/2009",
+    "dateComplaintFiled": "02/26/2010",
+    "vin": "3GCEK14V06G",
+    "components": "VISIBILITY",
+    "summary": "THE HEATER FAN BLOWER WENT BAD, MELTED BOTH ENDS OF THE PLUG-IN ON THE RESISTOR BLOCK. I CALLED THE LOCAL CHEVY DEALER AND WAS TOLD THEY HAD BEEN HAVING PROBLEMS WITH THIS PART AND THAT IT WOULD BE $500. TO FIX IT.  I PURCHASED THE PARTS TO FIX IT, AND DID IT MYSELF.  I SENT A LETTER TO CHEVROLET AND ASK WHY THE PARTS WEREN'T RECALLED, THIS COULD HAVE CAUSED A FIRE, CAUSING A WRECK OR DEATH. THEY CALLED BACK LATER AND SAID THAT THEY DIDN'T KNOW THEY HAD A PROBLEM WITH THIS PART.  IF THEY HAVE A SPECIAL WIRING KIT MADE JUST TO FIX THIS PROBLEM HOW CAN SAY THEY DON'T KNOW IT EXISTS. THE LOCAL DEALER TOLD ME THAT THEY HAD FIXED OVER 50 OF THESE, AND THIS IS A VERY SMALL DEALER, SO HOW MANY HAVE BEEN FIXED ALL OVER THE COUNTRY AND $500. A HIT.  THE CONSUMER SHOULDN'T HAVE TO PAY FOR SOMETHING THAT CHEVROLET KNOWS THEY HAVE A PROBLEM WITH. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10307477,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/08/2010",
+    "dateComplaintFiled": "02/08/2010",
+    "vin": "1GBHC24U56E",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "2006 CHEV HD2500 BLOWER MOTOR QUIT WORKING. TESTED AND FOUND BLOWER MOTOR CONTROL MODULE ELECTRICAL TERMINAL MELTED ALONG WITH PIGTAIL CONNECTOR. WE WERE TOLD BY CHEVROLET DEALERSHIP THIS IS A COMMON PROBLEM. REPLACED CONTROL MODULE ALONG WITH PIGTAIL. DEALERSHIP HAS THESE PARTS IN STOCK. MAY POSSIBLY BE A FIRE HAZARD.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10304402,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/30/2009",
+    "dateComplaintFiled": "02/03/2010",
+    "vin": "1GCHK23D16F",
+    "components": "SERVICE BRAKES, HYDRAULIC,POWER TRAIN",
+    "summary": "MY CHEVROLET 2500 HAS A FUNCTION CALLED GRADE BRAKING TO ASSIST THE BRAKES WHEN TOWING A LOAD DOWN HILL. IT HAS QUIT FUNCTIONING BUT THE DEALERS CANNOT FIGURE OUT HOW TO TROUBLESHOOT THE PROBLEM. THEY SAID SINCE NO CODES SHOW ON THE COMPUTER I HAVE TO WAIT UNTIL I HAVE A TRAILER BEHIND IT AND AM NEAR A DEALER THAT IS NEAR A STEEP GRADE TO TEST IT. THE WHOLE POINT OF THE SYSTEM IT TO KEEP THE TRUCK FROM RUNNING AWAY ON A STEEP GRADE. DOESN'T SOUND LIKE THE PLACE TO TEST IT. THERE ARE NO STEEP GRADES WITH IN 150 MILES OF ME. THERE SHOULD BE A SIMULATED TEST RUN BY THEIR COMPUTER. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10298708,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/02/2010",
+    "dateComplaintFiled": "01/08/2010",
+    "vin": "2GCEK13T961",
+    "components": "WHEELS",
+    "summary": "HAD BEEN OUT OF TOWN FOR WEEK-END.  WAS RETURNING AND TRAVELING NORTH ON I-65 TOWARDS MONTGOMERY, ALABAMA. EXITED I-65 NORTH TO MAKE A GAS STOP AT GREENVILLE, ALABAMA.  UPON REACHING YIELD SIGN NOTICED LOUD SCRAPING, CRUNCHING, POPPING NOISE COMING FROM LEFT FRONT OF VEHICLE.  STOPPED IMMMEDIATELY AT SERVICE STATION.  CHECKED VEHICLE BY MOVING BACKWARDS AND FORWARDS.  NOISE CONTINUED.  SPENT THE NIGHT AT HOTEL.  CALLED REPAIR SHOP FOLLOWING MONDAY MORNING.  THEY REPLACED FRONT WHEEL HUB ASSEMBLY.  THEY HAVE OLD PARTS.  MECHANIC SAID WE WERE LUCKY WHEEL DID NOT COME OFF ON INTERSTATE AND CAUSE BAD MVW.  VEHICLE HAS 35,000 MILES ON IT.  NO NOISE WAS COMING FROM WHEEL UNTIL EXITING HIGHWAY.  NO MOTION IN STEERING OR ANY INDICATION THAT THERE WAS A PROBLEM.  WAS TOLD BY SEVERAL OTHER MECHANICS THAT THIS IS NOT UNCOMMON INCIDENT.  THAT THE ASSEMBLY IS NOT SERVICABLE AND THAT IT JUST GOES BAD IMMEDIATELY WITHOUT WARNING.  HAVE HAD REPORT THAT ONE VEHICLE HAD BOTH WHEEL HUBS GO OUT WITHIN A FEW WEEKS OF EACH OTHER. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10296239,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/01/2009",
+    "dateComplaintFiled": "12/17/2009",
+    "vin": "2GCEC19N361",
+    "components": "TRACTION CONTROL SYSTEM",
+    "summary": "TL* THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500.  THE TRACTION CONTROL SYSTEM ACTIVATES WITHOUT WARRANT. WHEN THE FAILURE OCCURS THE VEHICLE WILL NOT ACCELERATE.  HE WAS IN THE PROCESS OF TAKING THE VEHICLE TO THE DEALER FOR INSPECTION.  THE FAILURE MILEAGE WAS 41,810.    UPDATED 01/1410 *BF  UPDATED 01/20/10*JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10294282,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "03/15/2009",
+    "dateComplaintFiled": "12/02/2009",
+    "vin": "",
+    "components": "STEERING",
+    "summary": "INTERMITTENT STEERING SHAFT AND COLUMN BEARING MAKES CLUNKING NOISE AND GRADUALLY BECOMES HARDER TO STEER OVER TIME. EVEN AFTER REPLACING THE COLUMN THE PROBLEM WILL RETURN ABOUT EVERY 10,000 - 20,000 MILES! THIS ALSO GIVES EXCESSIVE TIRE WARE. THIS IS AN ACCIDENT WAITING TO HAPPEN! *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10290740,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "11/02/2009",
+    "dateComplaintFiled": "11/02/2009",
+    "vin": "2GCEK13T061",
+    "components": "STEERING",
+    "summary": "MY 2006 CHEVY SILVERADO HAS DEVELOPED A RATTLE IN THE STEERING AT 10,000 MILES NOW AT 45,000 IT HAS GOT WORSE. AFTER SPEAKING WITH SEVERAL CHEVY TRUCK OWNERS 2003-2006 THEY ARE EXPERIENCING THE SAME PROBLEM SOME WITH 80,000 MILES ARE RATTLING ALL THE TIME I BELIEVE THIS HAS BECAME A RECALL ISSUE UNREPORTED. THE DEALERSHIP TELLS ME A UNIVERSAL JOINT IN THE STEERING COLUMN NEEDS REPLACE AT $230.00 MY 1991 SILVERADO NEVER HAD THIS PROBLEM AT 15YRS. OLD WITH 90,000 MILES. THIS PROBLEM LOOKS LIKE IT WILL ONLY GET WORSE . *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10289058,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/01/2009",
+    "dateComplaintFiled": "10/20/2009",
+    "vin": "",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "2006 CHEVY SILVERADO TRUCK WITH 9480 MILES. WHEN COMING TO A SLOW STOP ABS SYSTEM ON RIGHT SIDE WOULD ENGAGE UNDER NORMAL STOPPING AND CAUSE TRUCK TO LURCH. PROBLEM WAS A CRACKED SPEED SENSOR ON THAT SIDE - REPLACED PART, NORMAL BRAKING RETURNED. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10285211,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/04/2009",
+    "dateComplaintFiled": "09/25/2009",
+    "vin": "1GCEK19Z46Z",
+    "components": "TRACTION CONTROL SYSTEM",
+    "summary": "I HAVE BEEN EXPERIENCING UNINTENDED ABS ACTIVATION AT LOW SPEEDS (BELOW 7 MPH). THIS MAY RESULT IN A LOW SPEED COLLISION CAUSING PROPERTY DAMAGE AND BODILY INJURY DUE TO THE VEHICLE NOT STOPPING IN THE MANOR IN WHICH IT IS DESIGNED. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10277514,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "05/20/2008",
+    "dateComplaintFiled": "07/20/2009",
+    "vin": "",
+    "components": "SUSPENSION",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500.  WHILE DRIVING APPROXIMATELY 30 MPH, THE CONTACT HEARD A LOUD NOISE COMING FROM THE FRONT END OF THE VEHICLE.  THE NOISE GREW LOUDER WHEN THE BRAKE PEDAL WAS DEPRESSED.  THE DRIVER PULLED OVER TO THE SIDE OF THE ROAD AND CALLED ROADSIDE ASSISTANCE.  THE VEHICLE WAS TOWED TO AN AUTHORIZED DEALER FOR INSPECTION AND THEY STATED THAT THE FAILURE WAS DUE TO THE DRIVER'S SIDE WHEEL BEARING, WHICH WAS REPLACED.  THE VEHICLE WAS TAKEN BACK TO THE DEALER ON A SEPARATE OCCASION FOR THE IDENTICAL FAILURE.  HOWEVER, THE PASSENGER SIDE BARON WAS REPLACED.  THE VIN AND FAILURE MILEAGE WERE UNKNOWN.  THE CURRENT MILEAGE WAS 27,700.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10274609,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/13/2008",
+    "dateComplaintFiled": "06/22/2009",
+    "vin": "3GCEC14X26G",
+    "components": "ELECTRICAL SYSTEM,EQUIPMENT",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO.  THE CONTACT STATED THAT THE AIR CONDITIONING AND HEATING FAILED, IN ADDITION TO OTHER ELECTRICAL COMPONENTS.  SHE NOTICED THAT THE RESISTOR CONNECTOR AND WIRING HARNESS WERE MELTED.  THE VEHICLE HAS NOT BEEN REPAIRED.  THE MANUFACTURER WAS UNABLE TO ASSIST.  THE FAILURE MILEAGE WAS 45,000 AND CURRENT MILEAGE WAS 50,017.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10265263,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/16/2007",
+    "dateComplaintFiled": "04/14/2009",
+    "vin": "2GCEC13Z461",
+    "components": "AIR BAGS",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO.  THE CONTACT STATED THAT THE AIR BAG INDICATOR HAS REMAINED ILLUMINATED FOR OVER ONE YEAR.  SHE FOUND THAT IF THE AIR BAG INDICATOR IS ILLUMINATED, THE AIR BAGS WILL NOT DEPLOY.  THE DEALER HAS PREVIOUSLY REPAIRED THE VEHICLE, BUT THE FAILURE PERSISTS.  THE CONTACT DISCOVERED ONLINE THAT THERE WERE A COUPLE OF CONSUMERS WITH THE SAME ISSUE.  THE VEHICLE WILL BE REPAIRED, BUT THE DEALER DOES NOT KNOW IF THEY WILL PERFORM THE REPAIR.  THE FAILURE MILEAGE WAS UNKNOWN AND THE CURRENT MILEAGE WAS 43,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10262021,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/07/2009",
+    "dateComplaintFiled": "03/16/2009",
+    "vin": "",
+    "components": "SUSPENSION,STRUCTURE",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 3500.  WHILE DRIVING BETWEEN 55-60 MPH ON NORMAL ROAD CONDITIONS, THE VEHICLE VIBRATED UNEXPECTEDLY.  THE VEHICLE WAS TAKEN TO AN AUTHORIZED DEALER FOR INSPECTION AND THEY STATED THAT THE TORQUE CAUSED SEPARATION OF THE CENTRAL DIFFERENTIAL.  THE VEHICLE WAS REPAIRED.  IN ADDITION,  THE MAINFRAME CRACKED IN HALF, BUT WAS NOT REPAIRED.  THE FAILURE WAS POSSIBLY CONTRIBUTED TO THE WEIGHT OF THE SNOWPLOWS OR DIESEL.  THE VIN WAS UNKNOWN.  THE FAILURE AND CURRENT MILEAGES WERE UNAVAILABLE.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 3500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10258607,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/13/2008",
+    "dateComplaintFiled": "02/13/2009",
+    "vin": "",
+    "components": "ENGINE AND ENGINE COOLING",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET 2500 HD.  WHILE DRIVING DOWNHILL BETWEEN 30-50 MPH, THE TRANSMISSION BEGAN SHIFTING OUT OF GEAR UNEXPECTEDLY WHEN THE BRAKE PEDAL WAS DEPRESSED.  THE ROAD SURFACE WAS ICY.  THE CHECK ENGINE WARNING INDICATOR ILLUMINATED ON THE INSTRUMENT PANEL AND REMAINED ILLUMINATED UNTIL THE ENGINE WAS TURNED OFF.  THE VEHICLE WAS TAKEN TO AN AUTHORIZED DEALER FOR DIAGNOSTIC TESTING AND THEY STATED THAT THE FAILURE WAS RELATED TO A BLOCKED HEATER CORD.  THE VEHICLE WAS REPAIRED.  THE VIN WAS UNKNOWN.  THE FAILURE MILEAGE WAS 37,000 AND CURRENT MILEAGE WAS 37,400.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10256135,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/23/2009",
+    "dateComplaintFiled": "01/23/2009",
+    "vin": "1GCEK19B06Z",
+    "components": "SUSPENSION",
+    "summary": "BOTH RIGHT AND LEFT FRONT WHEEL BEARINGS/HUBS FAILED WITHIN 2000 MILES OF EACH OTHER, ONSET OF PROBLEM WAS SUDDEN FROM DETECTION OF GRINGING NOISE TO WOBBLE AND POSSIBLE LOSE OF TIRE (APPROXIMATELY 3 MILES) CURRENT MILEAGE 59,500. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10250926,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/10/2007",
+    "dateComplaintFiled": "12/06/2008",
+    "vin": "1GCHK23G36F",
+    "components": "ENGINE AND ENGINE COOLING",
+    "summary": "2006 CHEVROLET 2500 PICK-UP W/8.1 MOTOR.  FIRST THERE WAS FAULTY HOSES CAUSING LOW OIL WARNING TO COME ON.  NOW ENGINE IS LOW ON OIL WITH 1800 MILES SINCE LAST OIL CHANGE.  HAD TO PUT IN 1 1/4 QUART OF OIL.  AFTER ENGINE BREAK IN.  I SWITCHED TO MOBILE 1 5W30 SYNETHIC.  A RECOMMENDED OIL TO USE BY CHEVROLET.  DEALERS SERVICE DEPT.  SAYS ITS SUPPOSE TO USE A QUART TO 2000MILES.  I DON'T BELIEVE THAT WITH THE MODERN TECHNOLOGY OF ENGINES. MAYBE YEARS AGO BUT NOT NOW.  IF THAT'S THE CASE THEN CHEVROLET SHOULD HAVE SAID THIS ENGINE USES OIL.  I GUARANTEE YOU NOT MANY WOULD HAVE BEEN SOLD. *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10241627,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/15/2007",
+    "dateComplaintFiled": "09/09/2008",
+    "vin": "1GCEK19B76Z",
+    "components": "SERVICE BRAKES, HYDRAULIC",
+    "summary": "PURCHASED 2006 CHEVROLET SILVERADO 1/2 TON PICKUP TRUCK NEW.  AT 2400 MILES, I STARTED EXPERIENCING A PULSATING IN THE BRAKES THAT CREATED A SEVERE SHIMMY IN THE STEERING WHEEL WHEN THE BRAKES BECAME WARM.  THE DEALER RESURFACED THE TWO FRONT ROTORS.  THE PROBLEM CONTINUED.  AT 6500 MILES, THE DEALER STATED THE DRUMS WERE OUT OF ROUND AND REPLACED THEM.  AT 13,000 MILES, PROBLEM STILL PERSISTED AND DEALER REPLACED FRONT ROTORS.  AT 21,000 MILES, THE PROBLEM WAS STILL OCCURRING AND I INQUIRED WITH A DIFFERENT DEALER WHO TEST DROVE THE TRUCK AND SAID THEY HAVE HAD THIS PROBLEM WITH OTHER VEHICLES, INCLUDING THE IMPALA AUTOMOBILE AND STATED THAT THERE IS NO FIX FOR THE PROBLEM.  IN MAY OF 2008, I PLACED A CALL DIRECTLY TO GM'S CUSTOMER SERVICE AND RECEIVED A RETURN CALL FROM A GENTLEMAN WHO STATED HE WAS CALLING FROM ARGENTINA TO RESPOND TO MY COMPLAINT.  ALL THAT ACCOMPLISHED WAS FOR HIM TO ARRANGE ANOTHER APPOINTMENT WITH THE ORIGINAL DEALERSHIP FOR ANOTHER INSPECTION.  AT 23,000 MILES, THE DEALERSHIP SUGGESTED THAT WHEN I AM DRIVING DOWN A STEEP INCLINE THAT GM ADVISES I SHOULD USE A LOWER GEAR TO HELP REDUCE THE VEHICLE SPEED AND NOT CREATE AN OVERHEATED CONDITION WHICH THEY SAY WAS CAUSING THE VIBRATION.  THE VIBRATION OCCURS ON LEVEL GROUND AS WELL AS COMING DOWN A HILL AND IT IS BECOMING INCREASINGLY MORE DIFFICULT TO CONTROL THE VEHICLE WHEN THIS OCCURS AND MAY LEAD TO AN ACCIDENT IF THE BRAKES FAIL.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10238842,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/04/2007",
+    "dateComplaintFiled": "08/19/2008",
+    "vin": "2GCEK13TX61",
+    "components": "TIRES",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500.  THE VEHICLE HAS BRIDGESTONE DUELER A/T 693 TIRES, SIZE P265/70R17.  THE TIRES WERE PURCHASED NEW WHEN THE VEHICLE HAD 25,000 MILES.  THE TREAD BEGAN TO WEAR IN AN UNUSUAL MANNER IN THE CENTER OF ALL FOUR TIRES.  THE CONTACT CHECKED THE TIRE PRESSURE ON A REGULAR BASIS, BUT THE CENTER OF ALL FOUR TIRES CONTINUED TO WEAR UNNATURALLY.  NEITHER THE VEHICLE MANUFACTURER NOR THE TIRE MANUFACTURER WERE NOTIFIED.  THE CONTACT REFERENCED NHTSA CAMPAIGN ID NUMBER 04T018000 (TIRES:TREAD/BELT).  THE DOT NUMBER AND FAILURE MILEAGE WERE UNKNOWN.  THE CURRENT MILEAGE WAS 42,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "BRIDGESTONE",
+      "productModel": "DUELER A/T 693",
+      "size": "P265/70R17",
+      "manufacturer": "Bridgestone Americas Tire Operations"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10234025,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/02/2008",
+    "dateComplaintFiled": "07/11/2008",
+    "vin": "1GCEK19B26Z",
+    "components": "POWER TRAIN",
+    "summary": "THE TRANNY IN MY 06 SILVERADO QUIT SHIFTING FROM 2ND TO 3RD GEAR.  MY TRUCK HAD 45,700 MILES, JUST OUT OF THE WARRANTY BY 9,700.  THERE WAS NO WARNING SIGNS LEADING UP TO THE FAILURE.  NOT EVEN A  MESSAGE FROM THE DASH COMPUTER OR A TRANSMISSION LIGHT.  DEALERSHIP SAID TRANNY WASN'T PUTTING ENOUGH PRESSURE IN THE SHIFT PLATES AND IT SMOKED A COUPLE OF THEM.  DEALERSHIP ALSO SAID THEY DON'T KNOW WHAT CAUSES THE PROBLEMS IT JUST HAPPENS.  LUCKILY FOR ME DEALERSHIP CALLED A REP AND I ONLY HAD TO PAY A $500 DOLLAR DEDUCTIBLE BECAUSE MY PICKUP WAS SO WELL CARED FOR AND THERE WAS NO REASON FOR THIS TO HAPPEN.  SO IF THIS HAPPENS TO YOU MAKE SURE YOU CHECK INTO THEM OR YOURSELF CALLING A REP.  $500 IS CHEAPER THAN A REBUILD OR NEW TRANNY.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10226387,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/30/2008",
+    "dateComplaintFiled": "05/01/2008",
+    "vin": "1GCEK19T06E",
+    "components": "POWER TRAIN",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500.  THE CONTACT ACCIDENTALLY REALIZED THAT WHEN THE VEHICLE IS IN THE OFF POSITION, HE IS ABLE TO SHIFT INTO DRIVE AND/OR REVERSE.  THE DEALER STATED INFORMED HIM THAT HE WOULD HAVE TO PAY FOR A DIAGNOSTIC SINCE HIS VEHICLE WAS NO LONGER UNDER WARRANTY.  THE FAILURE OCCURRED ON APRIL 30, 2008.  THE FAILURE MILEAGE WAS 41,190.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10217878,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/11/2008",
+    "dateComplaintFiled": "02/12/2008",
+    "vin": "",
+    "components": "STEERING",
+    "summary": "I HAVE A 2006 CHEVROLET SILVERADO THAT HAS PRESENTED A PROBLEM IN THE STEERING ASSEMBLY OF THE VEHICLE. I NOTICED A MOANING NOISE THAT WAS PRESENT WHILE TURNING TO THE RIGHT. I BROUGHT THIS UP TO THE DEALER IN MY AREA AND THEY INFORMED ME THAT MY PROBLEM WAS MY STEERING BOX WAS LEAKING AND NEEDED REPLACEMENT. I WENT AHEAD WITH THE SUGGESTED REPAIR. THIS HOWEVER DID NOT FIX MY PROBLEM. I BROUGHT THE TRUCK BACK, THEY EXAMINED IT AND TOLD ME TO REPLACE THE POWER STEERING PUMP AS IT WAS LEAKING AND THAT SHOULD TAKE CARE OF IT. I DID AS SUGGESTED BUT STILL NOT FIXED. MIND YOU THIS WAS AT 50,000 MILES. I BROUGHT THE TRUCK BACK, EXAMINED IT AGAIN, AND THIS TIME WAS TOLD THAT I NEEDED TO REPLACE BOTH TIE ROD ENDS AND THE IDLER ARM TO CORRECT THE PROBLEM. SO I DID AS SUGGESTED. STILL NOT FIXED. I TOOK IT BACK AGAIN, THEY EXAMINED IT, AND BY THIS TIME THE PROBLEM IS GETTING WORSE, LOUDER NOISE ETC. THEY SAID, WELL THE POWER STEERING CONTROL VALVE NEEDED REPLACEMENT, I AGREED, THEY SAID THIS WOULD DO IT. THE DEALER FIXED HALF OF IT. NOW I HAVE A HIGH PITCHED NOISE UNDER THE HOOD AND THE REMEDY FOR THAT IS TO REPLACE THE STEERING BOX THAT I REPLACED 30,000 MILES PRIOR. I NEEDED TO HAND OVER MORE MONEY AND IN TWO AND A HALF YEARS I GO THROUGH TWO STEERING BOXES, SO I CALLED CHEVY AND ASKED THEM IF MAYBE THEY WOULD HELP WITH THE BILL, THEY AGREED TO PAY A PORTION, BUT THAT'S NOT REALLY GOOD ENOUGH IN MY BOOK. IF THEY CANT STAND BEHIND A STEERING BOX FOR 30,000 MILES WHAT'S NEXT. THE DEALER HAS ALSO INFORMED ME THAT THIS DOES EFFECT MY BRAKING AS WELL AS THE TRUCK IDLING IRREGULARLY. I AM VERY DISSATISFIED WITH CHEVROLET AND GM. WHEN I WANTED TO TAKE THIS TO THE NEXT STEP WITH THE COMPANY, THEY TOLD ME I SHOULD NOT SPOIL A GOOD DEAL THAT THEY ARE OFFERING, AND IF I DO TAKE IT HIGHER I WAS ADVISED THEY MIGHT NOT BE SO KIND TO ME. WHAT A DEAL!!  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10216913,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "02/04/2008",
+    "dateComplaintFiled": "02/04/2008",
+    "vin": "1GCHK29D76E",
+    "components": "POWER TRAIN",
+    "summary": "LOWER TRANSMISSION LINE LEAKING AGAIN SHORTLY AFTER BEING REPLACED WITH A NEW ONE. THIS IS HAPPENING TO VERY MANY TRUCK NUMEROUS TIMES. 2006 2500 HD DURAMAX /ALISON.  *TR",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10211598,
+    "manufacturer": "General Motors, LLC",
+    "crash": true,
+    "fire": false,
+    "numberOfInjuries": 3,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/12/2007",
+    "dateComplaintFiled": "12/12/2007",
+    "vin": "2GCEC13VX61",
+    "components": "AIR BAGS",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 1500.  WHILE DRIVING BETWEEN 35-40 MPH, THE FRONT AIR BAGS FAILED TO DEPLOY DURING A FRONT END CRASH.  GENERAL MOTORS HAS NOT BEEN NOTIFIED.  THE CONTACT SUSTAINED BRUISING AND A SPRAINED ANKLE.  HER DAUGHTER SUSTAINED A SEVERELY BRUISED HIP AND HER SON IS EXPERIENCING SEVERE MUSCLE ACHES.  THE POLICE WAS CALLED TO THE SCENE AND A REPORT WAS FILED.  THE CURRENT AND FAILURE MILEAGES WERE 43,000.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10208319,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/01/1901",
+    "dateComplaintFiled": "11/02/2007",
+    "vin": "",
+    "components": "EXTERIOR LIGHTING",
+    "summary": "2006 CHEVY SILVERADO WITH FAULTY BRAKE LIGHTS. CONSUMER STATED THAT THE BRAKE LIGHTS HAVE FAILED FOUR TIMES IN TEN MONTHS. THIS FAILURE ALMOST GOT THE CONSUMER IN A SERIOUS ACCIDENT.  *KB  THE CONSUMER DISCOVERED THE BULBS WERE NOT BURNING OUT, BUT THE PROBLEM WAS DUE TO ARCING CAUSED BY POORLY DESIGNED SOCKET CONTACTS.  THE CONSUMER STATED GM NEEDS TO REDESIGN THE SOCKET TO PROVIDE LINE CONTACT AT THE SOCKET/BULB ELECTRICAL INTERFACE. THE PRESENT DESIGN PROVIDES CONTACT ONLY. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10198616,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/05/2007",
+    "dateComplaintFiled": "08/06/2007",
+    "vin": "",
+    "components": "TIRES",
+    "summary": "TL*THE CONTACT OWNS A 2006 CHEVROLET SILVERADO 2500.  WHILE DRIVING APPROXIMATELY 65 MPH, THE FRONT PASSENGER SIDE TIRE BLEW OUT.  THE CONTACT WAS ABLE TO PULL TO THE SIDE OF THE ROAD WITHOUT A CRASH.  HE STATED THAT HE WILL CONTACT THE MANUFACTURER.  THE CONTACT STILL HAS THE FAILED AMERI-TECH TIRE.  THE VIN, ENGINE SIZE, NUMBER OF CYLINDERS, AND DOT NUMBER WERE UNKNOWN.  THE CURRENT AND FAILURE MILEAGES WERE 30,000. RETURNED USPS, 2ND ATTEMPT MADE 08/06/07 ATTEMPT FAILED . *LJ",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "AMERI-TECH",
+      "productModel": "AMERI-TECH",
+      "size": null,
+      "manufacturer": "GENERAL TIRE & RUBBER CO."
+     }
+    ]
+   },
+   {
+    "odiNumber": 10192516,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/24/2006",
+    "dateComplaintFiled": "06/06/2007",
+    "vin": "",
+    "components": "STEERING",
+    "summary": "MY 2006 SILVERADO AND 2002 GMC YUKON ARE BOTH MAKING A CLUNKING SOUND WHEN TURNING THE STEERING WHEEL EITHER LEFT OR RIGHT AND ALSO WHEN HITTING A BUMP.  IS THERE ANYONE ELSE COMPLAINING OF THIS PROBLEM AND WHAT CAN BE DONE ABOUT IT.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10188656,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/22/2007",
+    "dateComplaintFiled": "04/23/2007",
+    "vin": "1GCHC23D86F",
+    "components": "STEERING,SERVICE BRAKES, HYDRAULIC",
+    "summary": "VEHICLE HAD NOT BEEN DRIVEN FOR APPROX. 72 HOURS. LOST POWER ASSISTED BRAKES AND POWER ASSISTED STEERING ON TWO OCCASIONS ON SAME DAY WHILE BACKING AFTER STARTING.  REMOVED POWER STEERING/POWER BRAKE CAP ON RESERVOIR WITH ENGINE NOT RUNNING AFTER THE SECOND OCCASION.  FLUID BLEW OUT OF RESERVOIR (APPROXIMATELY 2-3 OUNCES). DID NOT DRIVE VEHICLE AT THAT TIME. NEXT TIME STARTED APPROX  8 HOURS LATER, NO FURTHER PROBLEM. DEALER COULD NOT REPLICATE PROBLEM THE NEXT DAY. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 2500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10185135,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/30/2006",
+    "dateComplaintFiled": "03/15/2007",
+    "vin": "1GCEC19X76Z",
+    "components": "STEERING,SUSPENSION,SERVICE BRAKES, HYDRAULIC,TIRES,WHEELS",
+    "summary": "FRONT END OUT OF ALIGNMENT CONSTANTLY, TIRES WEAR OUT, DEALERSHIP HAS REPLACED OR REFINISHED ROTORS THREE OR MORE TIMES AND THIS PROBLEM CONTINUES, THE ENGINE WHILE LIGHTLY ACCELERATING MAKE A NOISE, DEALER SAID HE COULD NOT HEAR THIS NOISE. I AM TRYING TO LEMON LAW THIS VEHICLE BECAUSE THE FRONT END IS A WEAK MANUFACTURER FRONT END AND NOT DESIGNED PROPERLY. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10181313,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "01/15/2007",
+    "dateComplaintFiled": "02/01/2007",
+    "vin": "",
+    "components": "SUSPENSION",
+    "summary": "I RECENTLY PURCHASED A 2006 CHEVROLET SILVERADO, IT IS LEANING VERY BADLY TO THE DRIVER SIDE OF THE VEHICLE.  I WAS TOLD THE VEHICLE IS NOT DAMAGED, BENT, OR WARPED IN ANY WAY.  I WAS TOLD IT WAS JUST BUILT \"THAT BADLY, AND SHOULD HAVE NEVER PASSED AN INSPECTION OF ANY KIND\".  THE DEALERSHIP FIRST TRIED TO USE THE SLACK ADJUSTER BARS THAT ARE MADE TO ADJUST THIS KIND OF PROBLEM.  THIS FIX DID NOT WORK SINCE IT WAS LEANING SO BADLY.  THEY ORDERED SPECIAL PARTS (A SHIM AND LONGER U-BOLTS) AND INSTALLED THEM A COUPLE DAYS LATER.  THIS ALSO DID NOT COME EVEN CLOSE TO FIXING THE PROBLEM, AND I WAS ONCE AGAIN SENT ON MY WAY.  I AM NOW WAITING FOR A RESPONSE FROM GM, WHILE I AM STILL BEING FORCED TO DRIVE MY UNSAFE VEHICLE WHICH I FEEL IS AT GREAT RISK FOR A ROLLOVER.  *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10176136,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/26/2006",
+    "dateComplaintFiled": "12/14/2006",
+    "vin": "2GCEC13T761",
+    "components": "STEERING",
+    "summary": "THE INTERMEDIATE SHAFT ON THE STEERING WHEEL COLUMN IS LOOSE. THE DEALER AND MANUFACTURER HAVE TOLD ME THAT THEY ARE AWARE OF THIS PROBLEM, BUT THERE IS NO FIX FOR IT. THE FRONT END ON THE VEHICLE WILL FEEL LOOSE AND BOUNCE WHILE DRIVING OVER UNEVEN PAVEMENT AND BUMPS AND MORE SO WHILE DRIVING ON FREEWAYS. THE VEHICLE FEELS UNSAFE. ALL THE DO IS PUT MORE LUBE IN THE SHAFT AND TELL ME I HAVE TO DEAL WITH IT. I AM HAVING AN ARBITRATION HEARING. HOPEFULLY SOMETHING GOOD WILL COME OUT OF IT.  *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10173307,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": true,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "10/27/2006",
+    "dateComplaintFiled": "11/13/2006",
+    "vin": "3GCEC14V66G",
+    "components": "FUEL SYSTEM, GASOLINE",
+    "summary": "I PURCHASED A BRAND NEW 2005 CHEVROLET SILVERADO 1500 IN MAY, 2006. I HAD NO TROUBLE WITH THE VEHICLE.. UNTIL OCTOBER 27.  I HAD 3800 MILES ON THE TRUCK. I HAD FILLED MY GAS TANK JUST OUT OF SAN FRANCISCO AND DROVE APPROXIMATELY 60 MILES JUST OUT SIDE OF CALISTOGA,  CALIFORNIA NORTHBOUND ON HWY 29. A WINDING, UPHILL MOUNTAINOUS ROAD, SINGLE LANE TRAFFIC EXCEPT FOR A FEW PASSING LANES AND TURN-OUTS.     I WAS DRIVING UP AN INCLINE.  I NOTICED SMOKE WISPING BEHIND THE CAB. ALMOST IMMEDIATELY, THE TRUCK DIED... RED INDICATORS ON. FORTUNATELY, IT DIED RIGHT AT A WIDE PASSING LANE LOCATION, AND I VEERED TO THE RIGHT, BLOCKING ONE OF TWO NORTHBOUND LANES.  I GOT OUT OF THE TRUCK AND SAW SERIOUS SMOKE AND SOME FLAME COMING FROM UNDER THE BED OF THE TRUCK, UP BETWEEN THE CAB AND THE FRONT OF THE BED. A VEHICLE BEHIND ME, EVIDENTLY SAW IT ALREADY AND PULLED OVER TO ASSIST. ANOTHER VEHICLE, DRIVING SOUTHBOUND PULLED OVER, HAD AN EXTINGUISHER WHICH I SHOT UNDERNEATH THE BED, BUT IT DID NOT HELP.  AT THAT POINT, I WAS CONCERNED THAT THE VEHICLE WOULD BLOW UP . THERE WAS AN EXTREME FIRE DANGER IN THE AREA AND THERE WAS A STRONG POSSIBILITY THAT THIS COULD ALSO TURN INTO A FOREST FIRE.  THERE WAS NO STOPPING THE FIRE . THE TRUCK WAS ENGULFED IN FLAMES.  THE CALISTOGA FIRE DEPARTMENT WAS ENROUTE. THE FIRE DEPARTMENT ARRIVED AND DOUSED THE TRUCK FIRE AND A  BRUSH FIRE.     CALIFORNIA HIGHWAY PATROL SHOWED UP. SECURED THE AREA FOR THE FIRE DEPARTMENT TO NEUTRALIZE ANY RESIDUAL FIRES AND THE ARRIVAL OF THE TOW TRUCK. THE TRUCK WAS TOTALLY BURNED.   A FULL BLOWN RAGING TRUCK FIRE, ON A SINGLE LANE HIGHWAY IN EXTREMELY DRY CONDITIONS, IN THE MIDDLE OF AN AREA WITH BLIND TURNS IN BOTH DIRECTIONS. ABSOLUTELY AMAZING. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10170402,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/27/2006",
+    "dateComplaintFiled": "10/10/2006",
+    "vin": "1GCEC19X96Z",
+    "components": "TIRES",
+    "summary": "DT*:  THE CONTACT STATED WHILE DRIVING 35 MPH ON NORMAL ROAD CONDITIONS, POOR TRACTION WAS OBSERVED WITH THE TIRES. UPON INSPECTION, TREAD PIECES WERE MISSING ON ALL FOUR TIRES.  THE VEHICLE WAS TAKEN TO THE DEALER WHO  REPLACED ALL TIRES WITH THE SAME BRAND NAME OF TIRES. THE DEALERSHIP MENTIONED THAT THE DEFECTIVE TIRES WOULD BE RESOLD. THE CONTACT WAS CONCERN BECAUSE THIS BRAND AND TIRE MAY NOT BE RELIABLE.  UPDATED 11/21/06. *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "GENERAL",
+      "productModel": "AMERI-TECH",
+      "size": null,
+      "manufacturer": "GENERAL TIRE & RUBBER CO."
+     }
+    ]
+   },
+   {
+    "odiNumber": 10167731,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "09/08/2006",
+    "dateComplaintFiled": "09/09/2006",
+    "vin": "",
+    "components": "STEERING",
+    "summary": "WHEN I TURN THE STEERING WHEEL NORMALLY FROM LEFT TO RIGHT I HEAR A CLICKING NOISE AS I TURN.  THE SERVICE MANAGER AT THE DEALERSHIP STATED THAT THERE IS A RING IN THE STEERING COLUMN THAT WORKS WITH THE AIRBAG.  HE STATED THAT IT CANNOT BE FIX AND THAT IS THE WAY IT IS.  WHEN I TOLD HIM THAT OTHER SLIVERADO'S THAT I DROVE DID NOT MAKE THE NOISE HE SAID THAT SOME ARE LOUDER THAN OTHERS BUT THERE'S NOTHING HE CAN DO THE FIX IT. COULD THE RING BE DEFECTIVE? IF SO WILL IT AFFECT THE AIRBAG?   *JB",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10164191,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "08/02/2006",
+    "dateComplaintFiled": "08/02/2006",
+    "vin": "1GCEK19B66Z",
+    "components": "EXTERIOR LIGHTING",
+    "summary": "DT*: THE CONTACT STATED THERE WAS A SHADOW 2 AND 1/2 FOOT WIDE ON BOTH SIDES OF THE VEHICLE WHEN THE HIGH BEAMS WERE ILLUMINATED.  THE DEALERSHIP WAS INFORMED.    UPDATED 9/5/2006 - *NM",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10163030,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "07/18/2006",
+    "dateComplaintFiled": "07/21/2006",
+    "vin": "2GCEC19Z961",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "DT*:  THE CONTACT STATED THAT WHILE TURNING THE KEY TO THE ACCESSORY POSITION, THE VEHICLE WAS ABLE TO BE TAKEN OUT OF PARK WITHOUT APPLYING THE FOOT BRAKE. THE MANUFACTURER WAS CONSULTED, WHO DETERMINED THE VEHICLE WAS PURPOSELY DESIGNED IN THAT MANNER.  THE CONTACT EXPRESSED THAT WHILE THE IGNITION WAS IN ACCESSORY POSITION A CHILD WAS ABLE TO TAKE THE VEHICLE OUT OF PARK WITHOUT APPLYING THE FOOT BRAKE.  AS A CONSEQUENCE, THE VEHICLE ROLLED DOWN THE DRIVEWAY AND ACROSS THE STREET.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10159585,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "06/11/2006",
+    "dateComplaintFiled": "06/12/2006",
+    "vin": "1GCEK19T46Z",
+    "components": "SUSPENSION",
+    "summary": "DT*:  THE CONTACT STATED WHILE DRIVING VARIOUS SPEEDS THE VEHICLE VIBRATED AND CAUSED EXCESSIVE TIRE WEAR.  THE VEHICLE WAS TAKEN TO AN INDEPENDENT TIRE DEALER WHO DETERMINED THE VEHICLE HAD A PROBLEM THAT CAUSED THE WEAR ON THE TIRES BUT THEY COULD NOT DETERMINE WHAT THE PROBLEM WAS.  THE VEHICLE WAS DRIVEN TO THE DEALER WHO DETERMINED NOTHING WAS WRONG WITH IT.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10156934,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "04/02/2006",
+    "dateComplaintFiled": "05/07/2006",
+    "vin": "",
+    "components": "TIRES",
+    "summary": "I HAVE A BRAND NEW 2006 CHEVY SILVERADO PICKUP AND IT CAME WITH P265/70R/17 GOODYEAR WRANGLER ST TIRES. AT 2700 MILES THE RIGHT REAR TIRE WENT FLAT WHILE TRAVELING ON A PAVED ROAD AND AT 5500 MILES THE LEFT FRONT TIRE WENT FLAT WHILE TRAVELING ON A GRAVELED ROAD. BOTH TIRES HAD CUTS IN THE CENTER OF THE TIRES AND WERE VERY SIMILAR. I COMPLAINED TO GOODYEAR AND THEY WON'T DO ANYTHING ABOUT THIS UNSAFE TIRE.  *NM",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO 1500",
+      "manufacturer": "General Motors, LLC"
+     },
+     {
+      "type": "Tire",
+      "productYear": "9999",
+      "productMake": "GOODYEAR",
+      "productModel": "WRANGLER ST",
+      "size": null,
+      "manufacturer": "Goodyear Tire & Rubber Company"
+     }
+    ]
+   },
+   {
+    "odiNumber": 10145941,
+    "manufacturer": "General Motors, LLC",
+    "crash": false,
+    "fire": false,
+    "numberOfInjuries": 0,
+    "numberOfDeaths": 0,
+    "dateOfIncident": "12/22/2005",
+    "dateComplaintFiled": "12/22/2005",
+    "vin": "2GCEK13T361",
+    "components": "ELECTRICAL SYSTEM",
+    "summary": "DT: THE CONTACT STATED THE INSTRUMENT CLUSTER DID NOT WORK AT ALL. THE MANUFACTURER WAS CONTACTED, AND ADVISED THE  CONTACT  TO BRING THE VEHICLE TO A GM DEALERSHIP FOR SERVICE.  THE CAUSE OF THE PROBLEM WAS UNDETERMINED.",
+    "products": [
+     {
+      "type": "Vehicle",
+      "productYear": "2006",
+      "productMake": "CHEVROLET",
+      "productModel": "SILVERADO",
+      "manufacturer": "General Motors, LLC"
+     }
+    ]
+   }
+  ]
+ },
+ "fixture_note": "Trimmed to every 6th complaint for repo size; counts in tests reflect the sample."
+}

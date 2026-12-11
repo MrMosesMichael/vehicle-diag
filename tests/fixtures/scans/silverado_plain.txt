@@ -1,0 +1,6 @@
+# 2006 Silverado 2500HD LBZ, codes read with a GM-capable tool, typed by hand
+ECM:
+P0087 current
+P0191 history
+TCM:
+U0100 history
